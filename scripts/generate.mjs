@@ -32,9 +32,15 @@ const componentSchemas = Object.entries(spec.components?.schemas || {});
 const componentTypeNames = new Map(
   componentSchemas.map(([name]) => [name, componentTypeName(name)]),
 );
+if (new Set(componentTypeNames.values()).size !== componentTypeNames.size) {
+  throw new Error("OpenAPI component schema names must generate unique TypeScript identifiers");
+}
 
 function schemaType(schema, depth = 0) {
   if (!schema || typeof schema !== "object" || depth > 30) return "unknown";
+  if (schema.nullable === true) {
+    return `(${schemaType({ ...schema, nullable: false }, depth + 1)}) | null`;
+  }
   if (Object.hasOwn(schema, "const")) return JSON.stringify(schema.const);
   if (Array.isArray(schema.enum) && schema.enum.length) {
     return schema.enum.map((value) => JSON.stringify(value)).join(" | ");
