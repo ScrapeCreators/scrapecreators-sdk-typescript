@@ -1,0 +1,49 @@
+{
+  "name": "@scrapecreators/sdk",
+  "version": "0.1.0",
+  "description": "Official TypeScript SDK for the ScrapeCreators API",
+  "type": "module",
+  "license": "MIT",
+  "author": "Scrape Creators",
+  "homepage": "https://docs.scrapecreators.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ScrapeCreators/scrapecreators-sdk-typescript.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ScrapeCreators/scrapecreators-sdk-typescript/issues"
+  },
+  "keywords": ["scrapecreators", "typescript", "sdk", "social-media-api"],
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "pnpm@10.18.1",
+  "files": ["dist", "openapi/openapi.json", "README.md", "LICENSE"],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./openapi.json": "./openapi/openapi.json",
+    "./package.json": "./package.json"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "check": "pnpm run generate:check && pnpm run typecheck && pnpm run test && pnpm run build",
+    "generate": "node scripts/generate.mjs",
+    "generate:check": "node scripts/check-generated.mjs",
+    "prepack": "pnpm run build",
+    "test": "pnpm run build && node --test tests/*.test.mjs",
+    "typecheck": "tsc -p tsconfig.typecheck.json"
+  },
+  "devDependencies": {
+    "typescript": "5.9.2"
+  }
+}
