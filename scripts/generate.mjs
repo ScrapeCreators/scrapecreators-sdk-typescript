@@ -77,8 +77,29 @@ function schemaType(schema, depth = 0) {
   return "unknown";
 }
 
+function schemaFromExample(value, depth = 0) {
+  if (value === null || value === undefined || depth > 20) return {};
+  if (Array.isArray(value)) {
+    const item = value.find((entry) => entry !== null && entry !== undefined);
+    return { type: "array", items: item === undefined ? {} : schemaFromExample(item, depth + 1) };
+  }
+  if (typeof value === "object") {
+    return {
+      type: "object",
+      properties: Object.fromEntries(
+        Object.entries(value).map(([key, child]) => [key, schemaFromExample(child, depth + 1)]),
+      ),
+      additionalProperties: true,
+    };
+  }
+  if (typeof value === "number") return { type: Number.isInteger(value) ? "integer" : "number" };
+  if (typeof value === "string" || typeof value === "boolean") return { type: typeof value };
+  return {};
+}
+
 function mediaSchema(operation) {
-  return operation.responses?.["200"]?.content?.["application/json"]?.schema || {};
+  const media = operation.responses?.["200"]?.content?.["application/json"];
+  return media?.schema || schemaFromExample(media?.example);
 }
 
 const operations = [];

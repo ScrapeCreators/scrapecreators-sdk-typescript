@@ -2,7 +2,7 @@
 
 Official TypeScript SDK for the [ScrapeCreators API](https://docs.scrapecreators.com/).
 
-The client and its request/response types are generated from ScrapeCreators' OpenAPI contract. The initial release covers all 186 documented operations.
+The client and its request/response types are generated from ScrapeCreators' published OpenAPI sample responses. The initial release covers all 186 documented operations.
 
 ## Install
 
@@ -79,8 +79,10 @@ try {
 - `openapi/openapi.json` is the pinned API contract used for a release.
 - `pnpm generate` regenerates `src/generated.ts` deterministically.
 - `pnpm check` verifies generated-code freshness, types, tests, and the production build.
-- Response types come from formal OpenAPI schemas, not TypeScript inference over live payloads.
-- Undocumented additive response fields may still be present at runtime. Only documented fields are guaranteed.
+- Response types come from the published sample responses, with formal OpenAPI schemas preferred when one is available.
+- Sample-derived properties are optional because third-party payloads can add or omit fields.
+- The SDK does not coerce or runtime-validate response fields. Existing production types remain unchanged.
+- Opaque IDs shown as strings in the samples, including `items[].caption.user.pk`, are generated as strings.
 
 ## Development
 

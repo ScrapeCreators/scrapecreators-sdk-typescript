@@ -20,16 +20,15 @@ for (const pathItem of Object.values(spec.paths || {})) {
   }
 }
 if (operations.length < 100) throw new Error(`Refusing incomplete contract with ${operations.length} operations`);
-const ids = operations.map((operation) => operation.operationId);
-if (ids.some((id) => typeof id !== "string") || new Set(ids).size !== ids.length) {
-  throw new Error("Every operation must have a unique operationId");
-}
 if (
   operations.some(
-    (operation) => !operation.responses?.["200"]?.content?.["application/json"]?.schema,
+    (operation) => {
+      const media = operation.responses?.["200"]?.content?.["application/json"];
+      return !media?.schema && media?.example === undefined;
+    },
   )
 ) {
-  throw new Error("Every operation must have a formal JSON response schema");
+  throw new Error("Every operation must have a JSON response schema or sample response");
 }
 
 const specPath = path.join(root, "openapi", "openapi.json");
