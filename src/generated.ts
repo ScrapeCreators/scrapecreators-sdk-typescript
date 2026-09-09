@@ -347,13 +347,20 @@ export type GetV3TiktokProfileVideosResponse = ({
   "width"?: number;
   [key: string]: unknown;
 };
-  "avatar_meta_info_list"?: Array<{
+  "avatar_meta_info_list"?: Array<({
   "avatar_category"?: number;
   "avatar_meta_info"?: {
   [key: string]: unknown;
 };
   [key: string]: unknown;
-}>;
+}) | ({
+  "avatar_category"?: number;
+  "avatar_meta_info"?: {
+  "avatar_source"?: number;
+  [key: string]: unknown;
+};
+  [key: string]: unknown;
+})>;
   "avatar_thumb"?: {
   "height"?: number;
   "uri"?: string;
@@ -1479,13 +1486,20 @@ export type GetV3TiktokProfileVideosResponse = ({
   "width"?: number;
   [key: string]: unknown;
 };
-  "avatar_meta_info_list"?: Array<{
+  "avatar_meta_info_list"?: Array<({
   "avatar_category"?: number;
   "avatar_meta_info"?: {
   [key: string]: unknown;
 };
   [key: string]: unknown;
-}>;
+}) | ({
+  "avatar_category"?: number;
+  "avatar_meta_info"?: {
+  "avatar_source"?: number;
+  [key: string]: unknown;
+};
+  [key: string]: unknown;
+})>;
   "avatar_thumb"?: {
   "height"?: number;
   "uri"?: string;
@@ -3537,7 +3551,7 @@ export type GetV1TiktokUserFollowingResponse = ({
   "now"?: number;
   [key: string]: unknown;
 };
-  "followings"?: Array<{
+  "followings"?: Array<({
   "accept_private_policy"?: boolean;
   "account_labels"?: unknown;
   "account_region"?: string;
@@ -3735,7 +3749,406 @@ export type GetV1TiktokUserFollowingResponse = ({
   "youtube_channel_title"?: string;
   "youtube_expire_time"?: number;
   [key: string]: unknown;
-}>;
+}) | ({
+  "accept_private_policy"?: boolean;
+  "account_labels"?: unknown;
+  "account_region"?: string;
+  "ad_cover_url"?: unknown;
+  "advance_feature_item_order"?: unknown;
+  "advanced_feature_info"?: unknown;
+  "apple_account"?: number;
+  "authority_status"?: number;
+  "avatar_168x168"?: {
+  "height"?: number;
+  "uri"?: string;
+  "url_list"?: Array<string>;
+  "url_prefix"?: unknown;
+  "width"?: number;
+  [key: string]: unknown;
+};
+  "avatar_300x300"?: {
+  "height"?: number;
+  "uri"?: string;
+  "url_list"?: Array<string>;
+  "url_prefix"?: unknown;
+  "width"?: number;
+  [key: string]: unknown;
+};
+  "avatar_larger"?: {
+  "height"?: number;
+  "uri"?: string;
+  "url_list"?: Array<string>;
+  "url_prefix"?: unknown;
+  "width"?: number;
+  [key: string]: unknown;
+};
+  "avatar_medium"?: {
+  "height"?: number;
+  "uri"?: string;
+  "url_list"?: Array<string>;
+  "url_prefix"?: unknown;
+  "width"?: number;
+  [key: string]: unknown;
+};
+  "avatar_thumb"?: {
+  "height"?: number;
+  "uri"?: string;
+  "url_list"?: Array<string>;
+  "url_prefix"?: unknown;
+  "width"?: number;
+  [key: string]: unknown;
+};
+  "avatar_uri"?: string;
+  "aweme_count"?: number;
+  "bind_phone"?: string;
+  "bold_fields"?: unknown;
+  "can_message_follow_status_list"?: Array<number>;
+  "can_set_geofencing"?: unknown;
+  "cha_list"?: unknown;
+  "comment_filter_status"?: number;
+  "comment_setting"?: number;
+  "commerce_user_level"?: number;
+  "cover_url"?: Array<unknown>;
+  "create_time"?: number;
+  "custom_verify"?: string;
+  "cv_level"?: string;
+  "download_prompt_ts"?: number;
+  "download_setting"?: number;
+  "duet_setting"?: number;
+  "enabled_filter_all_comments"?: boolean;
+  "enterprise_verify_reason"?: string;
+  "events"?: unknown;
+  "fake_data_info"?: {
+  [key: string]: unknown;
+};
+  "favoriting_count"?: number;
+  "fb_expire_time"?: number;
+  "follow_status"?: number;
+  "follower_count"?: number;
+  "follower_status"?: number;
+  "followers_detail"?: unknown;
+  "following_count"?: number;
+  "friends_status"?: number;
+  "geofencing"?: unknown;
+  "google_account"?: string;
+  "has_email"?: boolean;
+  "has_facebook_token"?: boolean;
+  "has_insights"?: boolean;
+  "has_orders"?: boolean;
+  "has_twitter_token"?: boolean;
+  "has_youtube_token"?: boolean;
+  "hide_search"?: boolean;
+  "homepage_bottom_toast"?: unknown;
+  "ins_id"?: string;
+  "is_ad_fake"?: boolean;
+  "is_block"?: boolean;
+  "is_discipline_member"?: boolean;
+  "is_mute"?: number;
+  "is_mute_lives"?: number;
+  "is_mute_non_story_post"?: number;
+  "is_mute_story"?: number;
+  "is_phone_binded"?: boolean;
+  "is_star"?: boolean;
+  "item_list"?: unknown;
+  "language"?: string;
+  "live_agreement"?: number;
+  "live_commerce"?: boolean;
+  "live_verify"?: number;
+  "mention_status"?: number;
+  "mutual_relation_avatars"?: unknown;
+  "need_points"?: unknown;
+  "need_recommend"?: number;
+  "nickname"?: string;
+  "original_musician"?: {
+  "digg_count"?: number;
+  "music_count"?: number;
+  "music_used_count"?: number;
+  "new_release_clip_ids"?: unknown;
+  [key: string]: unknown;
+};
+  "platform_sync_info"?: unknown;
+  "prevent_download"?: boolean;
+  "react_setting"?: number;
+  "region"?: string;
+  "relative_users"?: unknown;
+  "reply_with_video_flag"?: number;
+  "room_id"?: number;
+  "search_highlight"?: unknown;
+  "sec_uid"?: string;
+  "secret"?: number;
+  "share_info"?: {
+  "now_invitation_card_image_urls"?: unknown;
+  "share_desc"?: string;
+  "share_desc_info"?: string;
+  "share_qrcode_url"?: {
+  "height"?: number;
+  "uri"?: string;
+  "url_list"?: Array<unknown>;
+  "url_prefix"?: unknown;
+  "width"?: number;
+  [key: string]: unknown;
+};
+  "share_title"?: string;
+  "share_title_myself"?: string;
+  "share_title_other"?: string;
+  "share_url"?: string;
+  [key: string]: unknown;
+};
+  "share_qrcode_uri"?: string;
+  "shield_comment_notice"?: number;
+  "shield_digg_notice"?: number;
+  "shield_edit_field_info"?: unknown;
+  "shield_follow_notice"?: number;
+  "short_id"?: string;
+  "show_image_bubble"?: boolean;
+  "signature"?: string;
+  "special_account"?: {
+  "special_account_list"?: unknown;
+  [key: string]: unknown;
+};
+  "special_lock"?: number;
+  "status"?: number;
+  "stitch_setting"?: number;
+  "story_status"?: number;
+  "total_favorited"?: number;
+  "tw_expire_time"?: number;
+  "twitter_id"?: string;
+  "twitter_name"?: string;
+  "type_label"?: unknown;
+  "uid"?: string;
+  "unique_id"?: string;
+  "unique_id_modify_time"?: number;
+  "user_all_story_metadata"?: {
+  [key: string]: unknown;
+};
+  "user_canceled"?: boolean;
+  "user_mode"?: number;
+  "user_now_pack_info"?: {
+  [key: string]: unknown;
+};
+  "user_period"?: number;
+  "user_profile_guide"?: unknown;
+  "user_rate"?: number;
+  "user_spark_info"?: {
+  [key: string]: unknown;
+};
+  "user_tags"?: unknown;
+  "verification_type"?: number;
+  "verify_info"?: string;
+  "video_icon"?: {
+  "height"?: number;
+  "uri"?: string;
+  "url_list"?: Array<unknown>;
+  "url_prefix"?: unknown;
+  "width"?: number;
+  [key: string]: unknown;
+};
+  "white_cover_url"?: unknown;
+  "with_commerce_entry"?: boolean;
+  "with_shop_entry"?: boolean;
+  "youtube_channel_id"?: string;
+  "youtube_channel_title"?: string;
+  "youtube_expire_time"?: number;
+  [key: string]: unknown;
+}) | ({
+  "accept_private_policy"?: boolean;
+  "account_labels"?: unknown;
+  "account_region"?: string;
+  "ad_cover_url"?: unknown;
+  "advance_feature_item_order"?: unknown;
+  "advanced_feature_info"?: unknown;
+  "apple_account"?: number;
+  "authority_status"?: number;
+  "avatar_168x168"?: {
+  "height"?: number;
+  "uri"?: string;
+  "url_list"?: Array<string>;
+  "url_prefix"?: unknown;
+  "width"?: number;
+  [key: string]: unknown;
+};
+  "avatar_300x300"?: {
+  "height"?: number;
+  "uri"?: string;
+  "url_list"?: Array<string>;
+  "url_prefix"?: unknown;
+  "width"?: number;
+  [key: string]: unknown;
+};
+  "avatar_larger"?: {
+  "height"?: number;
+  "uri"?: string;
+  "url_list"?: Array<string>;
+  "url_prefix"?: unknown;
+  "width"?: number;
+  [key: string]: unknown;
+};
+  "avatar_medium"?: {
+  "height"?: number;
+  "uri"?: string;
+  "url_list"?: Array<string>;
+  "url_prefix"?: unknown;
+  "width"?: number;
+  [key: string]: unknown;
+};
+  "avatar_thumb"?: {
+  "height"?: number;
+  "uri"?: string;
+  "url_list"?: Array<string>;
+  "url_prefix"?: unknown;
+  "width"?: number;
+  [key: string]: unknown;
+};
+  "avatar_uri"?: string;
+  "aweme_count"?: number;
+  "bind_phone"?: string;
+  "bold_fields"?: unknown;
+  "can_message_follow_status_list"?: unknown;
+  "can_set_geofencing"?: unknown;
+  "cha_list"?: unknown;
+  "comment_filter_status"?: number;
+  "comment_setting"?: number;
+  "commerce_user_level"?: number;
+  "cover_url"?: Array<unknown>;
+  "create_time"?: number;
+  "custom_verify"?: string;
+  "cv_level"?: string;
+  "download_prompt_ts"?: number;
+  "download_setting"?: number;
+  "duet_setting"?: number;
+  "enabled_filter_all_comments"?: boolean;
+  "enterprise_verify_reason"?: string;
+  "events"?: unknown;
+  "fake_data_info"?: {
+  [key: string]: unknown;
+};
+  "favoriting_count"?: number;
+  "fb_expire_time"?: number;
+  "follow_status"?: number;
+  "follower_count"?: number;
+  "follower_status"?: number;
+  "followers_detail"?: unknown;
+  "following_count"?: number;
+  "friends_status"?: number;
+  "geofencing"?: unknown;
+  "google_account"?: string;
+  "has_email"?: boolean;
+  "has_facebook_token"?: boolean;
+  "has_insights"?: boolean;
+  "has_orders"?: boolean;
+  "has_twitter_token"?: boolean;
+  "has_youtube_token"?: boolean;
+  "hide_search"?: boolean;
+  "homepage_bottom_toast"?: unknown;
+  "ins_id"?: string;
+  "is_ad_fake"?: boolean;
+  "is_block"?: boolean;
+  "is_discipline_member"?: boolean;
+  "is_mute"?: number;
+  "is_mute_lives"?: number;
+  "is_mute_non_story_post"?: number;
+  "is_mute_story"?: number;
+  "is_phone_binded"?: boolean;
+  "is_star"?: boolean;
+  "item_list"?: unknown;
+  "language"?: string;
+  "live_agreement"?: number;
+  "live_commerce"?: boolean;
+  "live_verify"?: number;
+  "mention_status"?: number;
+  "mutual_relation_avatars"?: unknown;
+  "need_points"?: unknown;
+  "need_recommend"?: number;
+  "nickname"?: string;
+  "original_musician"?: {
+  "digg_count"?: number;
+  "music_count"?: number;
+  "music_used_count"?: number;
+  "new_release_clip_ids"?: unknown;
+  [key: string]: unknown;
+};
+  "platform_sync_info"?: unknown;
+  "prevent_download"?: boolean;
+  "react_setting"?: number;
+  "region"?: string;
+  "relative_users"?: unknown;
+  "reply_with_video_flag"?: number;
+  "room_id"?: number;
+  "search_highlight"?: unknown;
+  "sec_uid"?: string;
+  "secret"?: number;
+  "share_info"?: {
+  "now_invitation_card_image_urls"?: unknown;
+  "share_desc"?: string;
+  "share_desc_info"?: string;
+  "share_qrcode_url"?: {
+  "height"?: number;
+  "uri"?: string;
+  "url_list"?: Array<unknown>;
+  "url_prefix"?: unknown;
+  "width"?: number;
+  [key: string]: unknown;
+};
+  "share_title"?: string;
+  "share_title_myself"?: string;
+  "share_title_other"?: string;
+  "share_url"?: string;
+  [key: string]: unknown;
+};
+  "share_qrcode_uri"?: string;
+  "shield_comment_notice"?: number;
+  "shield_digg_notice"?: number;
+  "shield_edit_field_info"?: unknown;
+  "shield_follow_notice"?: number;
+  "short_id"?: string;
+  "show_image_bubble"?: boolean;
+  "signature"?: string;
+  "special_account"?: {
+  "special_account_list"?: unknown;
+  [key: string]: unknown;
+};
+  "special_lock"?: number;
+  "status"?: number;
+  "stitch_setting"?: number;
+  "story_status"?: number;
+  "total_favorited"?: number;
+  "tw_expire_time"?: number;
+  "twitter_id"?: string;
+  "twitter_name"?: string;
+  "type_label"?: unknown;
+  "uid"?: string;
+  "unique_id"?: string;
+  "unique_id_modify_time"?: number;
+  "user_canceled"?: boolean;
+  "user_mode"?: number;
+  "user_now_pack_info"?: {
+  [key: string]: unknown;
+};
+  "user_period"?: number;
+  "user_profile_guide"?: unknown;
+  "user_rate"?: number;
+  "user_spark_info"?: {
+  [key: string]: unknown;
+};
+  "user_tags"?: unknown;
+  "verification_type"?: number;
+  "verify_info"?: string;
+  "video_icon"?: {
+  "height"?: number;
+  "uri"?: string;
+  "url_list"?: Array<unknown>;
+  "url_prefix"?: unknown;
+  "width"?: number;
+  [key: string]: unknown;
+};
+  "white_cover_url"?: unknown;
+  "with_commerce_entry"?: boolean;
+  "with_shop_entry"?: boolean;
+  "youtube_channel_id"?: string;
+  "youtube_channel_title"?: string;
+  "youtube_expire_time"?: number;
+  [key: string]: unknown;
+})>;
   "has_more"?: boolean;
   "log_pb"?: {
   "impr_id"?: string;
@@ -7454,7 +7867,7 @@ export type GetV1TiktokSearchTopResponse = {
   "success"?: boolean;
   "credits_remaining"?: number;
   "credits_charged"?: number;
-  "items"?: Array<{
+  "items"?: Array<({
   "id"?: string;
   "desc"?: string;
   "content_type"?: string;
@@ -7740,7 +8153,375 @@ export type GetV1TiktokSearchTopResponse = {
   "url"?: string;
   "shop_product_url"?: unknown;
   [key: string]: unknown;
+}) | ({
+  "id"?: string;
+  "desc"?: string;
+  "content_type"?: string;
+  "create_time"?: string;
+  "desc_language"?: string;
+  "region"?: string;
+  "is_top"?: number;
+  "statistics"?: {
+  "aweme_id"?: string;
+  "collect_count"?: number;
+  "comment_count"?: number;
+  "digg_count"?: number;
+  "download_count"?: number;
+  "forward_count"?: number;
+  "lose_comment_count"?: number;
+  "lose_count"?: number;
+  "play_count"?: number;
+  "repost_count"?: number;
+  "share_count"?: number;
+  "whatsapp_share_count"?: number;
+  [key: string]: unknown;
+};
+  "video"?: {
+  "CoverTsp"?: number;
+  "ai_dynamic_cover"?: {
+  "uri"?: string;
+  "url_list"?: Array<string>;
+  "url_prefix"?: unknown;
+  [key: string]: unknown;
+};
+  "ai_dynamic_cover_bak"?: {
+  "uri"?: string;
+  "url_list"?: Array<string>;
+  "url_prefix"?: unknown;
+  [key: string]: unknown;
+};
+  "animated_cover"?: {
+  "uri"?: string;
+  "url_list"?: Array<string>;
+  "url_prefix"?: unknown;
+  [key: string]: unknown;
+};
+  "big_thumbs"?: Array<{
+  "duration"?: number;
+  "fext"?: string;
+  "img_num"?: number;
+  "img_uris"?: Array<string>;
+  "img_url"?: string;
+  "img_urls"?: Array<string>;
+  "img_x_len"?: number;
+  "img_x_size"?: number;
+  "img_y_len"?: number;
+  "img_y_size"?: number;
+  "interval"?: number;
+  "uri"?: string;
+  [key: string]: unknown;
 }>;
+  "bit_rate"?: Array<{
+  "HDR_bit"?: string;
+  "HDR_type"?: string;
+  "bit_rate"?: number;
+  "dub_infos"?: unknown;
+  "fid_profile_labels"?: string;
+  "fps"?: number;
+  "gear_name"?: string;
+  "is_bytevc1"?: number;
+  "play_addr"?: {
+  "data_size"?: number;
+  "file_cs"?: string;
+  "file_hash"?: string;
+  "height"?: number;
+  "uri"?: string;
+  "url_key"?: string;
+  "url_list"?: Array<string>;
+  "url_prefix"?: unknown;
+  "width"?: number;
+  [key: string]: unknown;
+};
+  "quality_type"?: number;
+  "video_extra"?: string;
+  [key: string]: unknown;
+}>;
+  "bit_rate_audio"?: Array<unknown>;
+  "cdn_url_expired"?: number;
+  "cla_info"?: {
+  "caption_infos"?: unknown;
+  "captions_type"?: number;
+  "creator_edited_caption_id"?: number;
+  "enable_auto_caption"?: number;
+  "has_original_audio"?: number;
+  "hide_original_caption"?: boolean;
+  "is_author_dubbing_qualified"?: boolean;
+  "no_caption_reason"?: number;
+  "no_caption_reason_v2"?: number;
+  "vertical_positions"?: unknown;
+  [key: string]: unknown;
+};
+  "cover"?: {
+  "data_size"?: number;
+  "height"?: number;
+  "uri"?: string;
+  "url_list"?: Array<string>;
+  "url_prefix"?: unknown;
+  "width"?: number;
+  [key: string]: unknown;
+};
+  "cover_is_custom"?: boolean;
+  "did_profile_labels"?: string;
+  "download_addr"?: {
+  "data_size"?: number;
+  "file_cs"?: string;
+  "height"?: number;
+  "uri"?: string;
+  "url_list"?: Array<string>;
+  "url_prefix"?: unknown;
+  "width"?: number;
+  [key: string]: unknown;
+};
+  "download_no_watermark_addr"?: {
+  "data_size"?: number;
+  "file_cs"?: string;
+  "file_hash"?: string;
+  "height"?: number;
+  "uri"?: string;
+  "url_key"?: string;
+  "url_list"?: Array<string>;
+  "url_prefix"?: unknown;
+  "width"?: number;
+  [key: string]: unknown;
+};
+  "duration"?: number;
+  "dynamic_cover"?: {
+  "data_size"?: number;
+  "height"?: number;
+  "uri"?: string;
+  "url_list"?: Array<string>;
+  "url_prefix"?: unknown;
+  "width"?: number;
+  [key: string]: unknown;
+};
+  "has_watermark"?: boolean;
+  "height"?: number;
+  "is_bytevc1"?: number;
+  "is_callback"?: boolean;
+  "is_long_video"?: number;
+  "meta"?: string;
+  "need_set_token"?: boolean;
+  "origin_cover"?: {
+  "data_size"?: number;
+  "height"?: number;
+  "uri"?: string;
+  "url_list"?: Array<string>;
+  "url_prefix"?: unknown;
+  "width"?: number;
+  [key: string]: unknown;
+};
+  "play_addr"?: {
+  "data_size"?: number;
+  "file_cs"?: string;
+  "file_hash"?: string;
+  "height"?: number;
+  "uri"?: string;
+  "url_key"?: string;
+  "url_list"?: Array<string>;
+  "url_prefix"?: unknown;
+  "width"?: number;
+  [key: string]: unknown;
+};
+  "play_addr_bytevc1"?: {
+  "data_size"?: number;
+  "file_cs"?: string;
+  "file_hash"?: string;
+  "height"?: number;
+  "uri"?: string;
+  "url_key"?: string;
+  "url_list"?: Array<string>;
+  "url_prefix"?: unknown;
+  "width"?: number;
+  [key: string]: unknown;
+};
+  "play_addr_h264"?: {
+  "data_size"?: number;
+  "file_cs"?: string;
+  "file_hash"?: string;
+  "height"?: number;
+  "uri"?: string;
+  "url_key"?: string;
+  "url_list"?: Array<string>;
+  "url_prefix"?: unknown;
+  "width"?: number;
+  [key: string]: unknown;
+};
+  "ratio"?: string;
+  "source_HDR_type"?: number;
+  "tags"?: unknown;
+  "vid_profile_labels"?: string;
+  "video_model"?: string;
+  "width"?: number;
+  [key: string]: unknown;
+};
+  "author"?: {
+  "accept_private_policy"?: boolean;
+  "account_labels"?: unknown;
+  "ad_cover_url"?: unknown;
+  "advance_feature_item_order"?: unknown;
+  "advanced_feature_info"?: unknown;
+  "authority_status"?: number;
+  "avatar_168x168"?: {
+  "height"?: number;
+  "uri"?: string;
+  "url_list"?: Array<string>;
+  "url_prefix"?: unknown;
+  "width"?: number;
+  [key: string]: unknown;
+};
+  "avatar_300x300"?: {
+  "height"?: number;
+  "uri"?: string;
+  "url_list"?: Array<string>;
+  "url_prefix"?: unknown;
+  "width"?: number;
+  [key: string]: unknown;
+};
+  "avatar_larger"?: {
+  "height"?: number;
+  "uri"?: string;
+  "url_list"?: Array<string>;
+  "url_prefix"?: unknown;
+  "width"?: number;
+  [key: string]: unknown;
+};
+  "avatar_medium"?: {
+  "height"?: number;
+  "uri"?: string;
+  "url_list"?: Array<string>;
+  "url_prefix"?: unknown;
+  "width"?: number;
+  [key: string]: unknown;
+};
+  "avatar_thumb"?: {
+  "height"?: number;
+  "uri"?: string;
+  "url_list"?: Array<string>;
+  "url_prefix"?: unknown;
+  "width"?: number;
+  [key: string]: unknown;
+};
+  "avatar_uri"?: string;
+  "aweme_count"?: number;
+  "bold_fields"?: unknown;
+  "can_message_follow_status_list"?: Array<number>;
+  "can_set_geofencing"?: unknown;
+  "cha_list"?: unknown;
+  "comment_filter_status"?: number;
+  "comment_setting"?: number;
+  "commerce_user_level"?: number;
+  "cover_url"?: unknown;
+  "custom_verify"?: string;
+  "cv_level"?: string;
+  "download_prompt_ts"?: number;
+  "enabled_filter_all_comments"?: boolean;
+  "enterprise_verify_reason"?: string;
+  "events"?: unknown;
+  "fake_data_info"?: {
+  [key: string]: unknown;
+};
+  "fb_expire_time"?: number;
+  "follow_status"?: number;
+  "follower_count"?: number;
+  "follower_status"?: number;
+  "followers_detail"?: unknown;
+  "following_count"?: number;
+  "friends_status"?: number;
+  "geofencing"?: unknown;
+  "hide_search"?: boolean;
+  "homepage_bottom_toast"?: unknown;
+  "ins_id"?: string;
+  "is_ad_fake"?: boolean;
+  "is_block"?: boolean;
+  "is_discipline_member"?: boolean;
+  "is_mute"?: number;
+  "is_mute_lives"?: number;
+  "is_mute_non_story_post"?: number;
+  "is_mute_story"?: number;
+  "is_star"?: boolean;
+  "item_list"?: unknown;
+  "live_agreement"?: number;
+  "live_commerce"?: boolean;
+  "live_verify"?: number;
+  "mention_status"?: number;
+  "mutual_relation_avatars"?: unknown;
+  "name_field"?: string;
+  "need_points"?: unknown;
+  "need_recommend"?: number;
+  "nickname"?: string;
+  "platform_sync_info"?: unknown;
+  "prevent_download"?: boolean;
+  "relative_users"?: unknown;
+  "reply_with_video_flag"?: number;
+  "room_id"?: number;
+  "search_highlight"?: unknown;
+  "search_user_desc"?: string;
+  "search_user_name"?: string;
+  "sec_uid"?: string;
+  "secret"?: number;
+  "shield_comment_notice"?: number;
+  "shield_digg_notice"?: number;
+  "shield_edit_field_info"?: unknown;
+  "shield_follow_notice"?: number;
+  "short_id"?: string;
+  "show_image_bubble"?: boolean;
+  "special_account"?: {
+  "special_account_list"?: unknown;
+  [key: string]: unknown;
+};
+  "special_lock"?: number;
+  "status"?: number;
+  "stitch_setting"?: number;
+  "story_status"?: number;
+  "total_favorited"?: number;
+  "type_label"?: unknown;
+  "uid"?: string;
+  "unique_id"?: string;
+  "user_canceled"?: boolean;
+  "user_mode"?: number;
+  "user_now_pack_info"?: {
+  [key: string]: unknown;
+};
+  "user_period"?: number;
+  "user_profile_guide"?: unknown;
+  "user_rate"?: number;
+  "user_spark_info"?: {
+  [key: string]: unknown;
+};
+  "user_tags"?: unknown;
+  "verification_type"?: number;
+  "verify_info"?: string;
+  "video_icon"?: {
+  "height"?: number;
+  "uri"?: string;
+  "url_list"?: Array<unknown>;
+  "url_prefix"?: unknown;
+  "width"?: number;
+  [key: string]: unknown;
+};
+  "white_cover_url"?: unknown;
+  "with_commerce_entry"?: boolean;
+  "with_shop_entry"?: boolean;
+  [key: string]: unknown;
+};
+  "music"?: {
+  "author"?: string;
+  "duration"?: number;
+  "id"?: number;
+  "title"?: string;
+  "play_url"?: string;
+  "matched_song"?: {
+  [key: string]: unknown;
+};
+  [key: string]: unknown;
+};
+  "is_eligible_for_commission"?: boolean;
+  "is_paid_partnership"?: boolean;
+  "is_ad"?: boolean;
+  "url"?: string;
+  "shop_product_url"?: unknown;
+  [key: string]: unknown;
+})>;
   "cursor"?: number;
   [key: string]: unknown;
 };
@@ -9009,7 +9790,7 @@ export type GetV1TiktokGetTrendingFeedResponse = {
   "success"?: boolean;
   "credits_remaining"?: number;
   "credits_charged"?: number;
-  "aweme_list"?: Array<{
+  "aweme_list"?: Array<({
   "aweme_id"?: string;
   "desc"?: string;
   "desc_language"?: string;
@@ -9105,7 +9886,75 @@ export type GetV1TiktokGetTrendingFeedResponse = {
   "create_time_utc"?: string;
   "url"?: string;
   [key: string]: unknown;
-}>;
+}) | ({
+  "aweme_id"?: string;
+  "desc"?: string;
+  "desc_language"?: string;
+  "region"?: string;
+  "statistics"?: {
+  "aweme_id"?: string;
+  "comment_count"?: number;
+  "digg_count"?: number;
+  "download_count"?: number;
+  "play_count"?: number;
+  "share_count"?: number;
+  "forward_count"?: number;
+  "lose_count"?: number;
+  "lose_comment_count"?: number;
+  "whatsapp_share_count"?: number;
+  "collect_count"?: number;
+  "repost_count"?: number;
+  [key: string]: unknown;
+};
+  "video"?: {
+  "play_addr"?: {
+  "uri"?: string;
+  "url_list"?: Array<string>;
+  "width"?: number;
+  "height"?: number;
+  "url_key"?: string;
+  "data_size"?: number;
+  "file_hash"?: string;
+  "url_prefix"?: unknown;
+  [key: string]: unknown;
+};
+  "download_addr"?: {
+  "uri"?: string;
+  "url_list"?: Array<string>;
+  "width"?: number;
+  "height"?: number;
+  "data_size"?: number;
+  "url_prefix"?: unknown;
+  [key: string]: unknown;
+};
+  [key: string]: unknown;
+};
+  "author"?: {
+  "uid"?: string;
+  "short_id"?: string;
+  "nickname"?: string;
+  "signature"?: string;
+  "follow_status"?: number;
+  "is_block"?: boolean;
+  "custom_verify"?: string;
+  "unique_id"?: string;
+  "region"?: string;
+  "is_discipline_member"?: boolean;
+  "secret"?: number;
+  "language"?: string;
+  "type_label"?: Array<unknown>;
+  "relative_users"?: unknown;
+  "cha_list"?: unknown;
+  "sec_uid"?: string;
+  [key: string]: unknown;
+};
+  "create_time"?: number;
+  "is_ad"?: boolean;
+  "is_eligible_for_commission"?: boolean;
+  "create_time_utc"?: string;
+  "url"?: string;
+  [key: string]: unknown;
+})>;
   [key: string]: unknown;
 };
 
@@ -9121,7 +9970,7 @@ export type GetV1TiktokShopSearchResponse = {
   "credits_charged"?: number;
   "query"?: string;
   "total_products"?: number;
-  "products"?: Array<{
+  "products"?: Array<({
   "product_id"?: string;
   "title"?: string;
   "image"?: {
@@ -9180,7 +10029,73 @@ export type GetV1TiktokShopSearchResponse = {
   [key: string]: unknown;
 };
   [key: string]: unknown;
-}>;
+}) | ({
+  "product_id"?: string;
+  "title"?: string;
+  "image"?: {
+  "height"?: number;
+  "width"?: number;
+  "uri"?: string;
+  "url_list"?: Array<string>;
+  [key: string]: unknown;
+};
+  "product_price_info"?: {
+  "sku_id"?: string;
+  "symbol_position"?: number;
+  "show_currency_space"?: boolean;
+  "currency_show_mode"?: number;
+  "currency_name"?: string;
+  "currency_symbol"?: string;
+  "sale_price_decimal"?: string;
+  "origin_price_decimal"?: string;
+  "sale_price_format"?: string;
+  "origin_price_format"?: string;
+  "discount_format"?: string;
+  "discount_decimal"?: string;
+  "reduce_price_format"?: string;
+  "single_product_price_format"?: string;
+  "single_product_price_decimal"?: string;
+  "sale_price_integer_part_format"?: string;
+  "sale_price_decimal_part_format"?: string;
+  "decimal_point_symbol"?: string;
+  "promotion_deduction_details"?: {
+  "seller_subtotal_deduction"?: string;
+  "seller_subtotal_deduction_decimal"?: string;
+  [key: string]: unknown;
+};
+  [key: string]: unknown;
+};
+  "rate_info"?: {
+  "score"?: number;
+  "review_count"?: string;
+  [key: string]: unknown;
+};
+  "sold_info"?: {
+  "sold_count"?: number;
+  [key: string]: unknown;
+};
+  "seller_info"?: {
+  "seller_id"?: string;
+  "shop_name"?: string;
+  "shop_logo"?: {
+  "height"?: number;
+  "width"?: number;
+  "uri"?: string;
+  "url_list"?: Array<string>;
+  [key: string]: unknown;
+};
+  [key: string]: unknown;
+};
+  "seo_url"?: {
+  "updated_at"?: string;
+  "canonical_url"?: string;
+  "slug"?: string;
+  "type"?: number;
+  "version"?: number;
+  [key: string]: unknown;
+};
+  [key: string]: unknown;
+})>;
   [key: string]: unknown;
 };
 
@@ -9222,14 +10137,20 @@ export type GetV1TiktokShopProductsResponse = {
   "shop_slogan"?: string;
   "format_followers_count"?: string;
   "format_video_count"?: string;
-  "store_sub_score"?: Array<{
+  "store_sub_score"?: Array<({
   "score"?: number;
   "type"?: number;
   "score_percentage"?: string;
   "high_light_tag"?: number;
   "platform_rate_type"?: number;
   [key: string]: unknown;
-}>;
+}) | ({
+  "score"?: number;
+  "type"?: number;
+  "score_percentage"?: string;
+  "platform_rate_type"?: number;
+  [key: string]: unknown;
+})>;
   "worst_rating"?: string;
   "best_rating"?: string;
   "creator_name"?: string;
@@ -9556,14 +10477,20 @@ export type GetV1TiktokProductResponse = {
   "format_global_sold_count"?: string;
   "format_followers_count"?: string;
   "format_video_count"?: string;
-  "store_sub_score"?: Array<{
+  "store_sub_score"?: Array<({
   "score"?: number;
   "type"?: number;
   "score_percentage"?: string;
   "high_light_tag"?: number;
   "platform_rate_type"?: number;
   [key: string]: unknown;
-}>;
+}) | ({
+  "score"?: number;
+  "type"?: number;
+  "score_percentage"?: string;
+  "platform_rate_type"?: number;
+  [key: string]: unknown;
+})>;
   "worst_rating"?: string;
   "best_rating"?: string;
   "creator_name"?: string;
@@ -9625,7 +10552,7 @@ export type GetV1TiktokShopProductReviewsResponse = {
   "credits_charged"?: number;
   "has_more"?: boolean;
   "total_reviews"?: string;
-  "product_reviews"?: Array<{
+  "product_reviews"?: Array<({
   "review_id"?: string;
   "product_id"?: string;
   "sku_id"?: string;
@@ -9643,7 +10570,23 @@ export type GetV1TiktokShopProductReviewsResponse = {
   "sku_specification"?: string;
   "review_country"?: string;
   [key: string]: unknown;
-}>;
+}) | ({
+  "review_id"?: string;
+  "product_id"?: string;
+  "sku_id"?: string;
+  "review_rating"?: number;
+  "review_time"?: string;
+  "is_verified_purchase"?: boolean;
+  "is_incentivized_review"?: boolean;
+  "product_name"?: string;
+  "reviewer_name"?: string;
+  "review_text"?: string;
+  "display_image_url"?: string;
+  "review_images"?: Array<string>;
+  "sku_specification"?: string;
+  "review_country"?: string;
+  [key: string]: unknown;
+})>;
   "review_ratings"?: {
   "review_count"?: string;
   "overall_score"?: number;
@@ -12092,7 +13035,7 @@ export type GetV1InstagramSearchHashtagResponse = {
   "credits_charged"?: number;
   "hashtag"?: string;
   "media_type"?: string;
-  "posts"?: Array<{
+  "posts"?: Array<({
   "id"?: string;
   "__typename"?: string;
   "shortcode"?: string;
@@ -12149,7 +13092,51 @@ export type GetV1InstagramSearchHashtagResponse = {
   [key: string]: unknown;
 }>;
   [key: string]: unknown;
-}>;
+}) | ({
+  "id"?: string;
+  "__typename"?: string;
+  "shortcode"?: string;
+  "url"?: string;
+  "caption"?: string;
+  "thumbnail_src"?: string;
+  "display_url"?: string;
+  "video_url"?: string;
+  "has_audio"?: boolean;
+  "accessibility_caption"?: unknown;
+  "product_type"?: string;
+  "video_duration"?: number;
+  "clips_music_attribution_info"?: {
+  "artist_name"?: string;
+  "song_name"?: string;
+  "uses_original_audio"?: boolean;
+  "should_mute_audio"?: boolean;
+  "should_mute_audio_reason"?: string;
+  "audio_id"?: string;
+  [key: string]: unknown;
+};
+  "is_video"?: boolean;
+  "owner"?: {
+  "id"?: string;
+  "username"?: string;
+  "is_verified"?: boolean;
+  "profile_pic_url"?: string;
+  "full_name"?: string;
+  "is_private"?: boolean;
+  "is_unpublished"?: boolean;
+  "follower_count"?: number;
+  "post_count"?: number;
+  [key: string]: unknown;
+};
+  "taken_at"?: string;
+  "is_ad"?: boolean;
+  "like_count"?: number;
+  "is_affiliate"?: boolean;
+  "is_paid_partnership"?: boolean;
+  "location"?: unknown;
+  "comment_count"?: number;
+  "comments"?: Array<unknown>;
+  [key: string]: unknown;
+})>;
   "cursor"?: string;
   [key: string]: unknown;
 };
@@ -12206,7 +13193,7 @@ export type GetV2InstagramReelsSearchResponse = {
   "success"?: boolean;
   "credits_remaining"?: number;
   "credits_charged"?: number;
-  "reels"?: Array<{
+  "reels"?: Array<({
   "id"?: string;
   "__typename"?: string;
   "shortcode"?: string;
@@ -12270,7 +13257,64 @@ export type GetV2InstagramReelsSearchResponse = {
   [key: string]: unknown;
 }>;
   [key: string]: unknown;
+}) | ({
+  "id"?: string;
+  "__typename"?: string;
+  "shortcode"?: string;
+  "url"?: string;
+  "caption"?: string;
+  "thumbnail_src"?: string;
+  "display_url"?: string;
+  "video_url"?: string;
+  "has_audio"?: boolean;
+  "accessibility_caption"?: unknown;
+  "product_type"?: string;
+  "video_duration"?: number;
+  "clips_music_attribution_info"?: {
+  "artist_name"?: string;
+  "song_name"?: string;
+  "uses_original_audio"?: boolean;
+  "should_mute_audio"?: boolean;
+  "should_mute_audio_reason"?: string;
+  "audio_id"?: string;
+  [key: string]: unknown;
+};
+  "is_video"?: boolean;
+  "owner"?: {
+  "id"?: string;
+  "username"?: string;
+  "is_verified"?: boolean;
+  "profile_pic_url"?: string;
+  "full_name"?: string;
+  "is_private"?: boolean;
+  "is_unpublished"?: boolean;
+  "follower_count"?: number;
+  "post_count"?: number;
+  [key: string]: unknown;
+};
+  "taken_at"?: string;
+  "is_ad"?: boolean;
+  "like_count"?: number;
+  "is_affiliate"?: boolean;
+  "is_paid_partnership"?: boolean;
+  "location"?: unknown;
+  "comment_count"?: number;
+  "comments"?: Array<{
+  "id"?: string;
+  "text"?: string;
+  "owner"?: {
+  "id"?: string;
+  "is_verified"?: boolean;
+  "profile_pic_url"?: string;
+  "username"?: string;
+  [key: string]: unknown;
+};
+  "like_count"?: number;
+  "created_at"?: string;
+  [key: string]: unknown;
 }>;
+  [key: string]: unknown;
+})>;
   [key: string]: unknown;
 };
 
@@ -12283,7 +13327,7 @@ export type GetV1InstagramAudioReelsResponse = {
   "success"?: boolean;
   "credits_remaining"?: number;
   "credits_charged"?: number;
-  "reels"?: Array<{
+  "reels"?: Array<({
   "gen_ai_chat_with_ai_cta_info"?: unknown;
   "collaborator_edit_eligibility"?: boolean;
   "number_of_qualities"?: number;
@@ -12692,7 +13736,449 @@ export type GetV1InstagramAudioReelsResponse = {
   "is_comments_gif_composer_enabled"?: boolean;
   "clips_tab_pinned_user_ids"?: Array<unknown>;
   [key: string]: unknown;
+}) | ({
+  "gen_ai_chat_with_ai_cta_info"?: unknown;
+  "collaborator_edit_eligibility"?: boolean;
+  "number_of_qualities"?: number;
+  "related_ads_pivots_media_info"?: string;
+  "is_artist_pick"?: boolean;
+  "translated_langs_for_autodub"?: Array<unknown>;
+  "subtype_name_for_REST__"?: string;
+  "is_eligible_for_poe"?: boolean;
+  "original_lang_for_translations"?: string;
+  "eligible_insights_entrypoints"?: string;
+  "igbio_product"?: unknown;
+  "hidden_likes_string_variant"?: number;
+  "is_social_ufi_disabled"?: boolean;
+  "boost_unavailable_reason"?: unknown;
+  "boost_unavailable_identifier"?: unknown;
+  "boost_unavailable_reason_v2"?: Array<unknown>;
+  "client_cache_key"?: string;
+  "can_reply"?: boolean;
+  "photo_of_you"?: boolean;
+  "media_attributions_data"?: Array<unknown>;
+  "media_ui_attributions_data"?: Array<unknown>;
+  "can_view_more_preview_comments"?: boolean;
+  "mezql_token"?: string;
+  "has_tagged_users"?: boolean;
+  "is_eligible_content_for_post_roll_ad"?: boolean;
+  "is_cutout_sticker_allowed"?: boolean;
+  "is_photo_comments_composer_enabled_for_author"?: boolean;
+  "hide_view_all_comment_entrypoint"?: boolean;
+  "has_liked"?: boolean;
+  "is_organic_product_tagging_eligible"?: boolean;
+  "view_state_item_type"?: number;
+  "video_sticker_locales"?: Array<unknown>;
+  "is_paid_partnership"?: boolean;
+  "is_in_profile_grid"?: boolean;
+  "is_tagged_media_shared_to_viewer_profile_grid"?: boolean;
+  "should_show_author_pog_for_tagged_media_shared_to_profile_grid"?: boolean;
+  "inventory_source"?: string;
+  "integrity_review_decision"?: string;
+  "has_delayed_metadata"?: boolean;
+  "filter_type"?: number;
+  "deleted_reason"?: number;
+  "device_timestamp"?: number;
+  "is_reshare_of_text_post_app_media_in_ig"?: boolean;
+  "timeline_pinned_user_ids"?: Array<unknown>;
+  "is_open_to_public_submission"?: boolean;
+  "profile_grid_control_enabled"?: boolean;
+  "can_see_insights_as_brand"?: boolean;
+  "media_reposter_bottomsheet_enabled"?: boolean;
+  "coauthor_producer_can_see_organic_insights"?: boolean;
+  "share_count_disabled"?: boolean;
+  "is_visual_reply_commenter_notice_enabled"?: boolean;
+  "should_request_ads"?: boolean;
+  "subscribe_cta_visible"?: boolean;
+  "sharing_friction_info"?: {
+  "bloks_app_url"?: unknown;
+  "sharing_friction_payload"?: unknown;
+  "should_have_sharing_friction"?: boolean;
+  [key: string]: unknown;
+};
+  "media_overlay_info"?: unknown;
+  "fb_user_tags"?: {
+  "in"?: Array<unknown>;
+  [key: string]: unknown;
+};
+  "coauthor_producers"?: Array<unknown>;
+  "cutout_sticker_info"?: Array<unknown>;
+  "invited_coauthor_producers"?: Array<unknown>;
+  "gen_ai_detection_method"?: {
+  "detection_method"?: string;
+  [key: string]: unknown;
+};
+  "comment_inform_treatment"?: {
+  "should_have_inform_treatment"?: boolean;
+  "text"?: string;
+  "action_type"?: unknown;
+  "url"?: unknown;
+  [key: string]: unknown;
+};
+  "creative_config"?: unknown;
+  "usertags"?: {
+  "in"?: Array<{
+  "show_category_of_user"?: unknown;
+  "position"?: Array<number>;
+  "user"?: {
+  "strong_id__"?: string;
+  "id"?: string;
+  "full_name"?: string;
+  "has_onboarded_to_text_post_app"?: unknown;
+  "is_private"?: boolean;
+  "is_verified"?: boolean;
+  "pk"?: string;
+  "pk_id"?: string;
+  "profile_pic_id"?: string;
+  "profile_pic_url"?: string;
+  "username"?: string;
+  [key: string]: unknown;
+};
+  [key: string]: unknown;
 }>;
+  [key: string]: unknown;
+};
+  "caption"?: {
+  "strong_id__"?: string;
+  "pk"?: string;
+  "bit_flags"?: number;
+  "content_type"?: string;
+  "created_at"?: number;
+  "created_at_utc"?: number;
+  "did_report_as_spam"?: boolean;
+  "is_covered"?: boolean;
+  "is_ranked_comment"?: boolean;
+  "media_id"?: string;
+  "private_reply_status"?: number;
+  "share_enabled"?: boolean;
+  "status"?: string;
+  "text"?: string;
+  "type"?: number;
+  "user"?: {
+  "strong_id__"?: string;
+  "id"?: string;
+  "pk"?: number;
+  "pk_id"?: string;
+  "username"?: string;
+  "full_name"?: string;
+  "is_private"?: boolean;
+  "is_verified"?: boolean;
+  "profile_pic_id"?: string;
+  "profile_pic_url"?: string;
+  "fbid_v2"?: string;
+  "is_unpublished"?: boolean;
+  [key: string]: unknown;
+};
+  "user_id"?: number;
+  [key: string]: unknown;
+};
+  "music_metadata"?: unknown;
+  "meta_ai_suggested_prompts"?: Array<unknown>;
+  "user"?: {
+  "is_embeds_disabled"?: boolean;
+  "id"?: string;
+  "pk"?: number;
+  "pk_id"?: string;
+  "strong_id__"?: string;
+  "fbid_v2"?: string;
+  "profile_pic_id"?: string;
+  "profile_pic_url"?: string;
+  "eligible_for_text_app_activation_badge"?: boolean;
+  "interop_messaging_user_fbid"?: string;
+  "username"?: string;
+  "full_name"?: string;
+  "is_private"?: boolean;
+  "is_unpublished"?: boolean;
+  "is_verified"?: boolean;
+  "show_account_transparency_details"?: boolean;
+  "transparency_product_enabled"?: boolean;
+  "third_party_downloads_enabled"?: number;
+  "feed_post_reshare_disabled"?: boolean;
+  "account_badges"?: Array<unknown>;
+  "account_type"?: number;
+  "has_anonymous_profile_picture"?: boolean;
+  "fan_club_info"?: {
+  "autosave_to_exclusive_highlight"?: unknown;
+  "connected_member_count"?: unknown;
+  "fan_club_id"?: unknown;
+  "fan_club_name"?: unknown;
+  "fan_consideration_page_revamp_eligiblity"?: unknown;
+  "has_enough_subscribers_for_ssc"?: unknown;
+  "is_fan_club_gifting_eligible"?: unknown;
+  "is_fan_club_referral_eligible"?: unknown;
+  "subscriber_count"?: unknown;
+  "has_created_ssc"?: unknown;
+  "is_free_trial_eligible"?: unknown;
+  "largest_public_bc_id"?: unknown;
+  "should_show_playlists_in_profile_tab"?: unknown;
+  [key: string]: unknown;
+};
+  [key: string]: unknown;
+};
+  "clips_metadata"?: {
+  "achievements_info"?: {
+  "num_earned_achievements"?: unknown;
+  "show_achievements"?: boolean;
+  [key: string]: unknown;
+};
+  "additional_audio_info"?: {
+  "additional_audio_username"?: unknown;
+  "audio_reattribution_info"?: {
+  "should_allow_restore"?: boolean;
+  [key: string]: unknown;
+};
+  [key: string]: unknown;
+};
+  "asset_recommendation_info"?: unknown;
+  "audio_ranking_info"?: {
+  "best_audio_cluster_id"?: string;
+  [key: string]: unknown;
+};
+  "audio_type"?: string;
+  "branded_content_tag_info"?: {
+  "can_add_tag"?: boolean;
+  [key: string]: unknown;
+};
+  "clips_creation_entry_point"?: string;
+  "content_appreciation_info"?: {
+  "enabled"?: boolean;
+  "entry_point_container"?: {
+  "comment"?: {
+  "action_type"?: string;
+  [key: string]: unknown;
+};
+  "overflow"?: unknown;
+  "pill"?: {
+  "action_type"?: string;
+  "priority"?: number;
+  [key: string]: unknown;
+};
+  [key: string]: unknown;
+};
+  [key: string]: unknown;
+};
+  "contextual_highlight_info"?: unknown;
+  "cutout_sticker_info"?: Array<unknown>;
+  "disable_use_in_clips_client_cache"?: boolean;
+  "featured_label"?: unknown;
+  "is_fan_club_promo_video"?: unknown;
+  "is_public_chat_welcome_video"?: boolean;
+  "is_shared_to_fb"?: boolean;
+  "mashup_info"?: {
+  "can_toggle_mashups_allowed"?: boolean;
+  "formatted_mashups_count"?: unknown;
+  "has_been_mashed_up"?: boolean;
+  "has_nonmimicable_additional_audio"?: boolean;
+  "is_creator_requesting_mashup"?: boolean;
+  "is_light_weight_check"?: boolean;
+  "is_pivot_page_available"?: boolean;
+  "is_light_weight_reuse_allowed_check"?: boolean;
+  "is_reuse_allowed"?: boolean;
+  "mashup_type"?: unknown;
+  "mashups_allowed"?: boolean;
+  "non_privacy_filtered_mashups_media_count"?: number;
+  "original_media"?: unknown;
+  "privacy_filtered_mashups_media_count"?: unknown;
+  [key: string]: unknown;
+};
+  "music_canonical_id"?: string;
+  "music_info"?: {
+  "music_asset_info"?: {
+  "allows_saving"?: boolean;
+  "artist_id"?: string;
+  "audio_asset_id"?: string;
+  "audio_cluster_id"?: string;
+  "cover_artwork_thumbnail_uri"?: string;
+  "cover_artwork_uri"?: string;
+  "dark_message"?: unknown;
+  "dash_manifest"?: unknown;
+  "display_artist"?: string;
+  "duration_in_ms"?: number;
+  "fast_start_progressive_download_url"?: string;
+  "has_lyrics"?: boolean;
+  "highlight_start_times_in_ms"?: Array<number>;
+  "id"?: string;
+  "ig_username"?: string;
+  "is_eligible_for_audio_effects"?: boolean;
+  "is_explicit"?: boolean;
+  "progressive_download_url"?: string;
+  "reactive_audio_download_url"?: unknown;
+  "sanitized_title"?: unknown;
+  "subtitle"?: string;
+  "title"?: string;
+  "spotify_track_metadata"?: unknown;
+  "lyrics"?: unknown;
+  "song_monetization_info"?: unknown;
+  "licensed_music_subtype"?: string;
+  "is_eligible_for_vinyl_sticker"?: boolean;
+  "web_30s_preview_download_url"?: string;
+  [key: string]: unknown;
+};
+  "music_consumption_info"?: {
+  "allow_media_creation_with_music"?: boolean;
+  "audio_asset_start_time_in_ms"?: number;
+  "derived_content_start_time_in_composition_in_ms"?: unknown;
+  "display_labels"?: unknown;
+  "audio_filter_infos"?: Array<unknown>;
+  "audio_muting_info"?: {
+  "allow_audio_editing"?: boolean;
+  "mute_audio"?: boolean;
+  "mute_reason_str"?: string;
+  "show_muted_audio_toast"?: boolean;
+  [key: string]: unknown;
+};
+  "contains_lyrics"?: unknown;
+  "derived_content_id"?: unknown;
+  "ig_artist"?: {
+  "strong_id__"?: string;
+  "id"?: string;
+  "full_name"?: string;
+  "is_private"?: boolean;
+  "is_verified"?: boolean;
+  "pk"?: number;
+  "pk_id"?: string;
+  "profile_pic_id"?: string;
+  "profile_pic_url"?: string;
+  "username"?: string;
+  [key: string]: unknown;
+};
+  "is_bookmarked"?: boolean;
+  "is_trending_in_clips"?: boolean;
+  "overlap_duration_in_ms"?: number;
+  "placeholder_profile_pic_url"?: string;
+  "should_allow_music_editing"?: boolean;
+  "should_mute_audio"?: boolean;
+  "should_mute_audio_reason"?: string;
+  "should_render_soundwave"?: boolean;
+  "trend_rank"?: unknown;
+  "previous_trend_rank"?: unknown;
+  [key: string]: unknown;
+};
+  [key: string]: unknown;
+};
+  "nux_info"?: unknown;
+  "original_sound_info"?: unknown;
+  "originality_info"?: unknown;
+  "professional_clips_upsell_type"?: number;
+  "show_achievements"?: boolean;
+  "reels_on_the_rise_info"?: unknown;
+  "reusable_text_attribute_string"?: unknown;
+  "reusable_text_info"?: unknown;
+  "shopping_info"?: unknown;
+  "template_info"?: unknown;
+  "viewer_interaction_settings"?: unknown;
+  [key: string]: unknown;
+};
+  "id"?: string;
+  "strong_id__"?: string;
+  "pk"?: string;
+  "fbid"?: string;
+  "media_type"?: number;
+  "like_and_view_counts_disabled"?: boolean;
+  "code"?: string;
+  "taken_at"?: number;
+  "product_type"?: string;
+  "caption_is_edited"?: boolean;
+  "can_viewer_reshare"?: boolean;
+  "can_viewer_save"?: boolean;
+  "comment_count"?: number;
+  "are_remixes_crosspostable"?: boolean;
+  "video_versions"?: Array<{
+  "url"?: string;
+  "height"?: number;
+  "width"?: number;
+  "type"?: number;
+  "id"?: string;
+  "fallback"?: unknown;
+  "url_expiration_timestamp_us"?: unknown;
+  "bandwidth"?: number;
+  [key: string]: unknown;
+}>;
+  "image_versions2"?: {
+  "candidates"?: Array<{
+  "estimated_scans_sizes"?: Array<unknown>;
+  "height"?: number;
+  "scans_profile"?: unknown;
+  "url"?: string;
+  "width"?: number;
+  [key: string]: unknown;
+}>;
+  "additional_candidates"?: {
+  "first_frame"?: {
+  "estimated_scans_sizes"?: Array<unknown>;
+  "height"?: number;
+  "scans_profile"?: unknown;
+  "url"?: string;
+  "width"?: number;
+  [key: string]: unknown;
+};
+  "igtv_first_frame"?: {
+  "estimated_scans_sizes"?: Array<unknown>;
+  "height"?: number;
+  "scans_profile"?: unknown;
+  "url"?: string;
+  "width"?: number;
+  [key: string]: unknown;
+};
+  "smart_frame"?: unknown;
+  [key: string]: unknown;
+};
+  "scrubber_spritesheet_info_candidates"?: {
+  "default"?: {
+  "sprite_urls"?: Array<string>;
+  "file_size_kb"?: number;
+  "max_thumbnails_per_sprite"?: number;
+  "rendered_width"?: number;
+  "sprite_height"?: number;
+  "sprite_width"?: number;
+  "thumbnail_duration"?: number;
+  "thumbnail_height"?: number;
+  "thumbnail_width"?: number;
+  "thumbnails_per_row"?: number;
+  "total_thumbnail_num_per_sprite"?: number;
+  "video_length"?: number;
+  [key: string]: unknown;
+};
+  [key: string]: unknown;
+};
+  "smart_thumbnail_enabled"?: unknown;
+  [key: string]: unknown;
+};
+  "has_audio"?: boolean;
+  "like_count"?: number;
+  "locations"?: Array<unknown>;
+  "is_dash_eligible"?: number;
+  "is_unified_video"?: boolean;
+  "enable_media_notes_production"?: boolean;
+  "play_count"?: number;
+  "fb_play_count"?: number;
+  "ig_play_count"?: number;
+  "is_third_party_downloads_eligible"?: boolean;
+  "original_width"?: number;
+  "original_height"?: number;
+  "is_reuse_allowed"?: boolean;
+  "has_shared_to_fb"?: number;
+  "has_privately_liked"?: boolean;
+  "ig_media_sharing_disabled"?: boolean;
+  "organic_tracking_token"?: string;
+  "has_views_fetching"?: boolean;
+  "video_duration"?: number;
+  "is_post_live_clips_media"?: boolean;
+  "is_quiet_post"?: boolean;
+  "is_comments_gif_composer_enabled"?: boolean;
+  "media_cropping_info"?: {
+  "four_by_three_crop"?: {
+  "crop_left"?: number;
+  "crop_right"?: number;
+  "crop_top"?: number;
+  "crop_bottom"?: number;
+  [key: string]: unknown;
+};
+  [key: string]: unknown;
+};
+  "clips_tab_pinned_user_ids"?: Array<unknown>;
+  [key: string]: unknown;
+})>;
   "cursor"?: string;
   "has_more"?: boolean;
   [key: string]: unknown;
@@ -12888,7 +14374,7 @@ export type GetV1InstagramUserHighlightDetailResponse = {
   "scans_profile"?: string;
   [key: string]: unknown;
 };
-  "crop_rect"?: Array<number>;
+  "crop_rect"?: Array<(number) | (number)>;
   "media_id"?: string;
   "full_image_version"?: unknown;
   "upload_id"?: unknown;
@@ -13153,13 +14639,19 @@ export type GetV1TelegramChannelPostsResponse = {
   "published_at"?: string;
   "view_count"?: number;
   "view_count_text"?: string;
-  "reactions"?: Array<{
+  "reactions"?: Array<({
   "emoji"?: string;
   "emoji_id"?: unknown;
   "count"?: number;
   "count_text"?: string;
   [key: string]: unknown;
-}>;
+}) | ({
+  "emoji"?: unknown;
+  "emoji_id"?: string;
+  "count"?: number;
+  "count_text"?: string;
+  [key: string]: unknown;
+})>;
   "reaction_count"?: number;
   "forwarded_from"?: unknown;
   "media"?: Array<unknown>;
@@ -13189,13 +14681,19 @@ export type GetV1TelegramPostResponse = {
   "published_at"?: string;
   "view_count"?: number;
   "view_count_text"?: string;
-  "reactions"?: Array<{
+  "reactions"?: Array<({
   "emoji"?: string;
   "emoji_id"?: unknown;
   "count"?: number;
   "count_text"?: string;
   [key: string]: unknown;
-}>;
+}) | ({
+  "emoji"?: unknown;
+  "emoji_id"?: string;
+  "count"?: number;
+  "count_text"?: string;
+  [key: string]: unknown;
+})>;
   "reaction_count"?: number;
   "forwarded_from"?: unknown;
   "media"?: Array<unknown>;
@@ -13612,7 +15110,7 @@ export type GetV1YoutubeSearchResponse = {
   "success"?: boolean;
   "credits_remaining"?: number;
   "credits_charged"?: number;
-  "videos"?: Array<{
+  "videos"?: Array<({
   "type"?: string;
   "id"?: string;
   "url"?: string;
@@ -13633,7 +15131,28 @@ export type GetV1YoutubeSearchResponse = {
   "lengthSeconds"?: number;
   "badges"?: Array<unknown>;
   [key: string]: unknown;
-}>;
+}) | ({
+  "type"?: string;
+  "id"?: string;
+  "url"?: string;
+  "title"?: string;
+  "thumbnail"?: string;
+  "channel"?: {
+  "id"?: string;
+  "title"?: string;
+  "handle"?: string;
+  "thumbnail"?: string;
+  [key: string]: unknown;
+};
+  "viewCountText"?: string;
+  "viewCountInt"?: number;
+  "publishedTimeText"?: string;
+  "publishedTime"?: string;
+  "lengthText"?: string;
+  "lengthSeconds"?: number;
+  "badges"?: Array<string>;
+  [key: string]: unknown;
+})>;
   "channels"?: Array<unknown>;
   "playlists"?: Array<unknown>;
   "shorts"?: Array<{
@@ -13688,7 +15207,7 @@ export type GetV1YoutubeSearchTypeaheadResponse = {
   "credits_charged"?: number;
   "data"?: {
   "query"?: string;
-  "suggestions"?: Array<{
+  "suggestions"?: Array<({
   "text"?: string;
   "type"?: string;
   "channel"?: {
@@ -13699,7 +15218,11 @@ export type GetV1YoutubeSearchTypeaheadResponse = {
   [key: string]: unknown;
 };
   [key: string]: unknown;
-}>;
+}) | ({
+  "text"?: string;
+  "type"?: string;
+  [key: string]: unknown;
+})>;
   [key: string]: unknown;
 };
   [key: string]: unknown;
@@ -13818,7 +15341,7 @@ export type GetV1YoutubeShortsTrendingResponse = {
   "success"?: boolean;
   "credits_remaining"?: number;
   "credits_charged"?: number;
-  "shorts"?: Array<{
+  "shorts"?: Array<({
   "id"?: string;
   "thumbnail"?: string;
   "url"?: string;
@@ -13844,7 +15367,32 @@ export type GetV1YoutubeShortsTrendingResponse = {
   "durationMs"?: number;
   "durationFormatted"?: string;
   [key: string]: unknown;
-}>;
+}) | ({
+  "id"?: string;
+  "thumbnail"?: string;
+  "url"?: string;
+  "title"?: string;
+  "description"?: string;
+  "commentCountText"?: string;
+  "commentCountInt"?: number;
+  "likeCountInt"?: unknown;
+  "viewCountText"?: string;
+  "viewCountInt"?: number;
+  "publishDateText"?: string;
+  "publishDate"?: string;
+  "channel"?: {
+  "id"?: string;
+  "url"?: string;
+  "handle"?: string;
+  "title"?: string;
+  [key: string]: unknown;
+};
+  "chapters"?: Array<unknown>;
+  "keywords"?: Array<string>;
+  "durationMs"?: number;
+  "durationFormatted"?: string;
+  [key: string]: unknown;
+})>;
   [key: string]: unknown;
 };
 
@@ -14151,7 +15699,7 @@ export type GetV1RumbleVideoCommentsResponse = {
   "numericId"?: number;
   "embedId"?: string;
   "url"?: string;
-  "comments"?: Array<{
+  "comments"?: Array<({
   "id"?: string;
   "text"?: string;
   "createdAt"?: string;
@@ -14167,7 +15715,23 @@ export type GetV1RumbleVideoCommentsResponse = {
   [key: string]: unknown;
 };
   [key: string]: unknown;
-}>;
+}) | ({
+  "id"?: string;
+  "text"?: string;
+  "createdAt"?: string;
+  "createdAtText"?: string;
+  "likeCount"?: number;
+  "dislikeCount"?: number;
+  "replyCount"?: unknown;
+  "author"?: {
+  "name"?: string;
+  "url"?: string;
+  "handle"?: string;
+  "avatar"?: unknown;
+  [key: string]: unknown;
+};
+  [key: string]: unknown;
+})>;
   [key: string]: unknown;
 };
 
@@ -14192,7 +15756,7 @@ export type GetV1LinkedinProfileResponse = {
   "image"?: string;
   [key: string]: unknown;
 }>;
-  "experience"?: Array<{
+  "experience"?: Array<({
   "@type"?: string;
   "name"?: string;
   "url"?: string;
@@ -14203,7 +15767,16 @@ export type GetV1LinkedinProfileResponse = {
   [key: string]: unknown;
 };
   [key: string]: unknown;
-}>;
+}) | ({
+  "@type"?: string;
+  "name"?: string;
+  "member"?: {
+  "@type"?: string;
+  "description"?: string;
+  [key: string]: unknown;
+};
+  [key: string]: unknown;
+})>;
   "articles"?: Array<{
   "headline"?: string;
   "author"?: string;
@@ -14459,7 +16032,7 @@ export type GetV1FacebookProfileResponse = {
   [key: string]: unknown;
 };
   "creationDate"?: string;
-  "businessHours"?: Array<{
+  "businessHours"?: Array<({
   "monday"?: {
   "open"?: unknown;
   "close"?: unknown;
@@ -14468,7 +16041,85 @@ export type GetV1FacebookProfileResponse = {
   [key: string]: unknown;
 };
   [key: string]: unknown;
+}) | ({
+  "tuesday"?: {
+  "open"?: string;
+  "close"?: string;
+  "intervals"?: Array<{
+  "open"?: string;
+  "close"?: string;
+  [key: string]: unknown;
 }>;
+  "fullText"?: string;
+  [key: string]: unknown;
+};
+  [key: string]: unknown;
+}) | ({
+  "wednesday"?: {
+  "open"?: string;
+  "close"?: string;
+  "intervals"?: Array<{
+  "open"?: string;
+  "close"?: string;
+  [key: string]: unknown;
+}>;
+  "fullText"?: string;
+  [key: string]: unknown;
+};
+  [key: string]: unknown;
+}) | ({
+  "thursday"?: {
+  "open"?: string;
+  "close"?: string;
+  "intervals"?: Array<{
+  "open"?: string;
+  "close"?: string;
+  [key: string]: unknown;
+}>;
+  "fullText"?: string;
+  [key: string]: unknown;
+};
+  [key: string]: unknown;
+}) | ({
+  "friday"?: {
+  "open"?: string;
+  "close"?: string;
+  "intervals"?: Array<{
+  "open"?: string;
+  "close"?: string;
+  [key: string]: unknown;
+}>;
+  "fullText"?: string;
+  [key: string]: unknown;
+};
+  [key: string]: unknown;
+}) | ({
+  "saturday"?: {
+  "open"?: string;
+  "close"?: string;
+  "intervals"?: Array<{
+  "open"?: string;
+  "close"?: string;
+  [key: string]: unknown;
+}>;
+  "fullText"?: string;
+  [key: string]: unknown;
+};
+  [key: string]: unknown;
+}) | ({
+  "sunday"?: {
+  "open"?: string;
+  "close"?: string;
+  "intervals"?: Array<{
+  "open"?: string;
+  "close"?: string;
+  [key: string]: unknown;
+}>;
+  "fullText"?: string;
+  [key: string]: unknown;
+};
+  [key: string]: unknown;
+})>;
   "id"?: string;
   "isPrivate"?: boolean;
   "name"?: string;
@@ -14545,7 +16196,7 @@ export type GetV1FacebookProfileReelsResponse = {
   "success"?: boolean;
   "credits_remaining"?: number;
   "credits_charged"?: number;
-  "reels"?: Array<{
+  "reels"?: Array<({
   "id"?: string;
   "post_id"?: string;
   "creation_time"?: string;
@@ -14571,7 +16222,32 @@ export type GetV1FacebookProfileReelsResponse = {
   [key: string]: unknown;
 };
   [key: string]: unknown;
-}>;
+}) | ({
+  "id"?: string;
+  "post_id"?: string;
+  "creation_time"?: string;
+  "url"?: string;
+  "view_count"?: number;
+  "feedback_id"?: string;
+  "video_id"?: string;
+  "thumbnail"?: string;
+  "play_time_in_ms"?: number;
+  "video_url"?: string;
+  "music"?: {
+  "id"?: string;
+  "track_title"?: string;
+  [key: string]: unknown;
+};
+  "author"?: {
+  "id"?: string;
+  "name"?: string;
+  "is_verified"?: boolean;
+  "url"?: string;
+  "image"?: string;
+  [key: string]: unknown;
+};
+  [key: string]: unknown;
+})>;
   "cursor"?: string;
   "next_page_id"?: string;
   [key: string]: unknown;
@@ -14618,7 +16294,7 @@ export type GetV1FacebookProfilePostsResponse = {
   "success"?: boolean;
   "credits_remaining"?: number;
   "credits_charged"?: number;
-  "posts"?: Array<{
+  "posts"?: Array<({
   "id"?: string;
   "text"?: string;
   "url"?: string;
@@ -14654,7 +16330,79 @@ export type GetV1FacebookProfilePostsResponse = {
   [key: string]: unknown;
 }>;
   [key: string]: unknown;
+}) | ({
+  "id"?: string;
+  "text"?: string;
+  "url"?: string;
+  "permalink"?: string;
+  "author"?: {
+  "__typename"?: string;
+  "name"?: string;
+  "short_name"?: string;
+  "id"?: string;
+  [key: string]: unknown;
+};
+  "reactionCount"?: number;
+  "commentCount"?: number;
+  "videoViewCount"?: unknown;
+  "publishTime"?: number;
+  "videoDetails"?: {
+  "sdUrl"?: string;
+  "hdUrl"?: string;
+  "thumbnailUrl"?: string;
+  [key: string]: unknown;
+};
+  "topComments"?: Array<{
+  "id"?: string;
+  "text"?: string;
+  "publishTime"?: number;
+  "author"?: {
+  "id"?: string;
+  "name"?: string;
+  "gender"?: string;
+  "url"?: string;
+  [key: string]: unknown;
+};
+  [key: string]: unknown;
 }>;
+  [key: string]: unknown;
+}) | ({
+  "id"?: string;
+  "text"?: string;
+  "url"?: string;
+  "permalink"?: string;
+  "author"?: {
+  "__typename"?: string;
+  "name"?: string;
+  "short_name"?: string;
+  "id"?: string;
+  [key: string]: unknown;
+};
+  "reactionCount"?: number;
+  "commentCount"?: number;
+  "videoViewCount"?: number;
+  "publishTime"?: number;
+  "videoDetails"?: {
+  "sdUrl"?: string;
+  "hdUrl"?: string;
+  "thumbnailUrl"?: string;
+  [key: string]: unknown;
+};
+  "topComments"?: Array<{
+  "id"?: string;
+  "text"?: string;
+  "publishTime"?: number;
+  "author"?: {
+  "id"?: string;
+  "name"?: string;
+  "gender"?: string;
+  "url"?: string;
+  [key: string]: unknown;
+};
+  [key: string]: unknown;
+}>;
+  [key: string]: unknown;
+})>;
   "cursor"?: string;
   [key: string]: unknown;
 };
@@ -14936,7 +16684,7 @@ export type GetV1FacebookGroupPostsResponse = {
   "success"?: boolean;
   "credits_remaining"?: number;
   "credits_charged"?: number;
-  "posts"?: Array<{
+  "posts"?: Array<({
   "id"?: string;
   "text"?: unknown;
   "url"?: string;
@@ -14972,7 +16720,43 @@ export type GetV1FacebookGroupPostsResponse = {
   [key: string]: unknown;
 }>;
   [key: string]: unknown;
+}) | ({
+  "id"?: string;
+  "text"?: unknown;
+  "url"?: string;
+  "permalink"?: string;
+  "author"?: {
+  "__typename"?: string;
+  "name"?: string;
+  "short_name"?: string;
+  "id"?: string;
+  [key: string]: unknown;
+};
+  "reactionCount"?: number;
+  "commentCount"?: number;
+  "videoViewCount"?: unknown;
+  "publishTime"?: number;
+  "videoDetails"?: {
+  "sdUrl"?: string;
+  "hdUrl"?: string;
+  "thumbnailUrl"?: string;
+  [key: string]: unknown;
+};
+  "topComments"?: Array<{
+  "id"?: string;
+  "text"?: string;
+  "publishTime"?: number;
+  "author"?: {
+  "id"?: string;
+  "name"?: string;
+  "gender"?: string;
+  "url"?: string;
+  [key: string]: unknown;
+};
+  [key: string]: unknown;
 }>;
+  [key: string]: unknown;
+})>;
   "cursor"?: string;
   [key: string]: unknown;
 };
@@ -15022,7 +16806,7 @@ export type GetV1GithubUserRepositoriesResponse = {
   "success"?: boolean;
   "credits_remaining"?: number;
   "credits_charged"?: number;
-  "repositories"?: Array<{
+  "repositories"?: Array<({
   "id"?: number;
   "node_id"?: string;
   "name"?: string;
@@ -15061,7 +16845,41 @@ export type GetV1GithubUserRepositoriesResponse = {
   "created_at"?: string;
   "updated_at"?: string;
   [key: string]: unknown;
-}>;
+}) | ({
+  "id"?: number;
+  "node_id"?: string;
+  "name"?: string;
+  "full_name"?: string;
+  "owner"?: {
+  "id"?: number;
+  "login"?: string;
+  "avatar_url"?: string;
+  "url"?: string;
+  "type"?: string;
+  [key: string]: unknown;
+};
+  "private"?: boolean;
+  "url"?: string;
+  "description"?: string;
+  "fork"?: boolean;
+  "homepage"?: string;
+  "language"?: string;
+  "forks_count"?: number;
+  "stars_count"?: number;
+  "watchers_count"?: number;
+  "size"?: number;
+  "default_branch"?: string;
+  "open_issues_count"?: number;
+  "topics"?: Array<unknown>;
+  "license"?: unknown;
+  "archived"?: boolean;
+  "disabled"?: boolean;
+  "visibility"?: string;
+  "pushed_at"?: string;
+  "created_at"?: string;
+  "updated_at"?: string;
+  [key: string]: unknown;
+})>;
   "cursor"?: number;
   [key: string]: unknown;
 };
@@ -15104,7 +16922,7 @@ export type GetV1GithubUserActivityResponse = {
   "username"?: string;
   "year"?: number;
   "month"?: string;
-  "activity"?: Array<{
+  "activity"?: Array<({
   "summary"?: string;
   "details"?: Array<{
   "text"?: string;
@@ -15124,7 +16942,31 @@ export type GetV1GithubUserActivityResponse = {
   [key: string]: unknown;
 }>;
   [key: string]: unknown;
+}) | ({
+  "summary"?: string;
+  "details"?: Array<{
+  "text"?: string;
+  "repository"?: {
+  "text"?: string;
+  "url"?: string;
+  [key: string]: unknown;
+};
+  "links"?: Array<{
+  "text"?: string;
+  "url"?: string;
+  [key: string]: unknown;
 }>;
+  "language"?: string;
+  "date_text"?: string;
+  "date_description"?: string;
+  [key: string]: unknown;
+}>;
+  [key: string]: unknown;
+}) | ({
+  "summary"?: string;
+  "details"?: Array<unknown>;
+  [key: string]: unknown;
+})>;
   "no_activity"?: boolean;
   "message"?: unknown;
   "cursor"?: number;
@@ -15872,13 +17714,19 @@ export type GetV1FacebookAdLibraryAdResponse = ({
   "eu_total_reach"?: number;
   "age_country_gender_reach_breakdown"?: Array<{
   "country"?: string;
-  "age_gender_breakdowns"?: Array<{
+  "age_gender_breakdowns"?: Array<({
   "age_range"?: string;
   "male"?: number;
   "female"?: number;
   "unknown"?: number;
   [key: string]: unknown;
-}>;
+}) | ({
+  "age_range"?: string;
+  "male"?: number;
+  "female"?: number;
+  "unknown"?: unknown;
+  [key: string]: unknown;
+})>;
   [key: string]: unknown;
 }>;
   "payer_beneficiary_data"?: Array<{
@@ -16959,11 +18807,15 @@ export type GetV1TiktokAdLibraryAdResponse = {
   "interactive_time_analysis"?: {
   "ctr"?: {
   "metric"?: string;
-  "analysis"?: Array<{
+  "analysis"?: Array<({
   "second"?: number;
   "value"?: number;
   [key: string]: unknown;
-}>;
+}) | ({
+  "second"?: number;
+  "value"?: number;
+  [key: string]: unknown;
+})>;
   "duration"?: number;
   "highlight"?: Array<number>;
   "percentile"?: number;
@@ -16983,11 +18835,15 @@ export type GetV1TiktokAdLibraryAdResponse = {
 };
   "clicks"?: {
   "metric"?: string;
-  "analysis"?: Array<{
+  "analysis"?: Array<({
   "second"?: number;
   "value"?: number;
   [key: string]: unknown;
-}>;
+}) | ({
+  "second"?: number;
+  "value"?: number;
+  [key: string]: unknown;
+})>;
   "duration"?: number;
   "highlight"?: Array<number>;
   "percentile"?: number;
@@ -17007,11 +18863,15 @@ export type GetV1TiktokAdLibraryAdResponse = {
 };
   "remain"?: {
   "metric"?: string;
-  "analysis"?: Array<{
+  "analysis"?: Array<({
   "second"?: number;
   "value"?: number;
   [key: string]: unknown;
-}>;
+}) | ({
+  "second"?: number;
+  "value"?: number;
+  [key: string]: unknown;
+})>;
   "duration"?: number;
   "highlight"?: Array<unknown>;
   "percentile"?: number;
@@ -17019,7 +18879,7 @@ export type GetV1TiktokAdLibraryAdResponse = {
 };
   [key: string]: unknown;
 };
-  "recommended_for_you"?: Array<{
+  "recommended_for_you"?: Array<({
   "ad_title"?: string;
   "brand_name"?: string;
   "cost"?: number;
@@ -17043,7 +18903,35 @@ export type GetV1TiktokAdLibraryAdResponse = {
   [key: string]: unknown;
 };
   [key: string]: unknown;
-}>;
+}) | ({
+  "ad_title"?: string;
+  "brand_name"?: string;
+  "cost"?: number;
+  "ctr"?: number;
+  "favorite"?: boolean;
+  "id"?: string;
+  "industry_key"?: string;
+  "is_search"?: boolean;
+  "like"?: number;
+  "objective_key"?: string;
+  "video_info"?: {
+  "vid"?: string;
+  "duration"?: number;
+  "cover"?: string;
+  "video_url"?: {
+  "1080p"?: string;
+  "360p"?: string;
+  "480p"?: string;
+  "540p"?: string;
+  "720p"?: string;
+  [key: string]: unknown;
+};
+  "width"?: number;
+  "height"?: number;
+  [key: string]: unknown;
+};
+  [key: string]: unknown;
+})>;
   [key: string]: unknown;
 };
 
@@ -17064,7 +18952,7 @@ export type GetV1GoogleCompanyAdsResponse = {
   "success"?: boolean;
   "credits_remaining"?: number;
   "credits_charged"?: number;
-  "ads"?: Array<{
+  "ads"?: Array<({
   "advertiserId"?: string;
   "creativeId"?: string;
   "format"?: string;
@@ -17074,7 +18962,17 @@ export type GetV1GoogleCompanyAdsResponse = {
   "firstShown"?: string;
   "lastShown"?: string;
   [key: string]: unknown;
-}>;
+}) | ({
+  "advertiserId"?: string;
+  "creativeId"?: string;
+  "format"?: string;
+  "adUrl"?: string;
+  "advertiserName"?: string;
+  "imageUrl"?: string;
+  "firstShown"?: string;
+  "lastShown"?: string;
+  [key: string]: unknown;
+})>;
   "cursor"?: string;
   "number_of_ads_estimate"?: number;
   [key: string]: unknown;
@@ -17115,14 +19013,19 @@ export type GetV1GoogleAdResponse = {
   "platformImpressions"?: Array<unknown>;
   [key: string]: unknown;
 }>;
-  "variations"?: Array<{
+  "variations"?: Array<({
   "destinationUrl"?: string;
   "headline"?: string;
   "description"?: string;
   "allText"?: string;
   "imageUrl"?: string;
   [key: string]: unknown;
-}>;
+}) | ({
+  "destinationUrl"?: string;
+  "headline"?: string;
+  "description"?: string;
+  [key: string]: unknown;
+})>;
   [key: string]: unknown;
 };
 
@@ -17163,7 +19066,7 @@ export type GetV1LinkedinAdsSearchResponse = {
   "success"?: boolean;
   "credits_remaining"?: number;
   "credits_charged"?: number;
-  "ads"?: Array<{
+  "ads"?: Array<({
   "id"?: string;
   "description"?: string;
   "headline"?: unknown;
@@ -17190,7 +19093,31 @@ export type GetV1LinkedinAdsSearchResponse = {
   "totalImpressions"?: string;
   "impressionsByCountry"?: Array<unknown>;
   [key: string]: unknown;
-}>;
+}) | ({
+  "id"?: string;
+  "description"?: string;
+  "headline"?: string;
+  "poster"?: string;
+  "posterTitle"?: string;
+  "promotedBy"?: unknown;
+  "targeting"?: {
+  [key: string]: unknown;
+};
+  "image"?: unknown;
+  "video"?: string;
+  "carouselImages"?: Array<unknown>;
+  "adType"?: string;
+  "advertiser"?: string;
+  "advertiserLinkedinPage"?: string;
+  "cta"?: string;
+  "destinationUrl"?: string;
+  "adDuration"?: string;
+  "startDate"?: unknown;
+  "endDate"?: unknown;
+  "totalImpressions"?: unknown;
+  "impressionsByCountry"?: Array<unknown>;
+  [key: string]: unknown;
+})>;
   "paginationToken"?: string;
   "isLastPage"?: boolean;
   "totalAds"?: number;
@@ -18037,13 +19964,18 @@ export type GetV1TwitterCommunityResponse = {
 };
   "join_policy"?: string;
   "created_at"?: number;
-  "rules"?: Array<{
+  "rules"?: Array<({
   "rest_id"?: string;
   "description"?: string;
   "name"?: string;
   "id"?: string;
   [key: string]: unknown;
-}>;
+}) | ({
+  "rest_id"?: string;
+  "name"?: string;
+  "id"?: string;
+  [key: string]: unknown;
+})>;
   "members_facepile_results"?: Array<{
   "result"?: {
   "__typename"?: string;
@@ -18923,7 +20855,7 @@ export type GetV1RedditPostCommentsResponse = ({
   "parent_id"?: string;
   "url"?: string;
   "replies"?: {
-  "items"?: Array<{
+  "items"?: Array<({
   "url"?: string;
   "created_utc"?: number;
   "created_at_iso"?: string;
@@ -19007,7 +20939,427 @@ export type GetV1RedditPostCommentsResponse = ({
   "num_reports"?: unknown;
   "ups"?: number;
   [key: string]: unknown;
+}) | ({
+  "url"?: string;
+  "created_utc"?: number;
+  "created_at_iso"?: string;
+  "subreddit_id"?: string;
+  "approved_at_utc"?: unknown;
+  "author_is_blocked"?: boolean;
+  "comment_type"?: unknown;
+  "awarders"?: Array<unknown>;
+  "mod_reason_by"?: unknown;
+  "banned_by"?: unknown;
+  "author_flair_type"?: string;
+  "total_awards_received"?: number;
+  "subreddit"?: string;
+  "author_flair_template_id"?: unknown;
+  "likes"?: unknown;
+  "replies"?: {
+  "items"?: Array<{
+  "url"?: string;
+  "created_utc"?: number;
+  "created_at_iso"?: string;
+  "subreddit_id"?: string;
+  "approved_at_utc"?: unknown;
+  "author_is_blocked"?: boolean;
+  "comment_type"?: unknown;
+  "awarders"?: Array<unknown>;
+  "mod_reason_by"?: unknown;
+  "banned_by"?: unknown;
+  "author_flair_type"?: string;
+  "total_awards_received"?: number;
+  "subreddit"?: string;
+  "author_flair_template_id"?: unknown;
+  "likes"?: unknown;
+  "replies"?: {
+  "items"?: Array<unknown>;
+  "more"?: {
+  "has_more"?: boolean;
+  "next_cursor"?: unknown;
+  [key: string]: unknown;
+};
+  [key: string]: unknown;
+};
+  "user_reports"?: Array<unknown>;
+  "saved"?: boolean;
+  "id"?: string;
+  "banned_at_utc"?: unknown;
+  "mod_reason_title"?: unknown;
+  "gilded"?: number;
+  "archived"?: boolean;
+  "collapsed_reason_code"?: unknown;
+  "no_follow"?: boolean;
+  "author"?: string;
+  "can_mod_post"?: boolean;
+  "send_replies"?: boolean;
+  "parent_id"?: string;
+  "score"?: number;
+  "author_fullname"?: string;
+  "removal_reason"?: unknown;
+  "approved_by"?: unknown;
+  "mod_note"?: unknown;
+  "all_awardings"?: Array<unknown>;
+  "body"?: string;
+  "edited"?: boolean;
+  "top_awarded_type"?: unknown;
+  "downs"?: number;
+  "author_flair_css_class"?: unknown;
+  "name"?: string;
+  "is_submitter"?: boolean;
+  "collapsed"?: boolean;
+  "author_flair_richtext"?: Array<unknown>;
+  "author_patreon_flair"?: boolean;
+  "body_html"?: string;
+  "gildings"?: {
+  [key: string]: unknown;
+};
+  "collapsed_reason"?: unknown;
+  "distinguished"?: unknown;
+  "associated_award"?: unknown;
+  "stickied"?: boolean;
+  "author_premium"?: boolean;
+  "can_gild"?: boolean;
+  "link_id"?: string;
+  "unrepliable_reason"?: unknown;
+  "author_flair_text_color"?: unknown;
+  "score_hidden"?: boolean;
+  "permalink"?: string;
+  "subreddit_type"?: string;
+  "locked"?: boolean;
+  "report_reasons"?: unknown;
+  "created"?: number;
+  "author_flair_text"?: unknown;
+  "treatment_tags"?: Array<unknown>;
+  "subreddit_name_prefixed"?: string;
+  "controversiality"?: number;
+  "depth"?: number;
+  "author_flair_background_color"?: unknown;
+  "collapsed_because_crowd_control"?: unknown;
+  "mod_reports"?: Array<unknown>;
+  "num_reports"?: unknown;
+  "ups"?: number;
+  [key: string]: unknown;
 }>;
+  "more"?: {
+  "has_more"?: boolean;
+  "next_cursor"?: unknown;
+  [key: string]: unknown;
+};
+  [key: string]: unknown;
+};
+  "user_reports"?: Array<unknown>;
+  "saved"?: boolean;
+  "id"?: string;
+  "banned_at_utc"?: unknown;
+  "mod_reason_title"?: unknown;
+  "gilded"?: number;
+  "archived"?: boolean;
+  "collapsed_reason_code"?: unknown;
+  "no_follow"?: boolean;
+  "author"?: string;
+  "can_mod_post"?: boolean;
+  "send_replies"?: boolean;
+  "parent_id"?: string;
+  "score"?: number;
+  "author_fullname"?: string;
+  "removal_reason"?: unknown;
+  "approved_by"?: unknown;
+  "mod_note"?: unknown;
+  "all_awardings"?: Array<unknown>;
+  "body"?: string;
+  "edited"?: boolean;
+  "top_awarded_type"?: unknown;
+  "author_flair_css_class"?: unknown;
+  "name"?: string;
+  "is_submitter"?: boolean;
+  "downs"?: number;
+  "author_flair_richtext"?: Array<unknown>;
+  "author_patreon_flair"?: boolean;
+  "body_html"?: string;
+  "gildings"?: {
+  [key: string]: unknown;
+};
+  "collapsed_reason"?: unknown;
+  "distinguished"?: unknown;
+  "associated_award"?: unknown;
+  "stickied"?: boolean;
+  "author_premium"?: boolean;
+  "can_gild"?: boolean;
+  "link_id"?: string;
+  "unrepliable_reason"?: unknown;
+  "author_flair_text_color"?: unknown;
+  "score_hidden"?: boolean;
+  "permalink"?: string;
+  "subreddit_type"?: string;
+  "locked"?: boolean;
+  "report_reasons"?: unknown;
+  "created"?: number;
+  "author_flair_text"?: unknown;
+  "treatment_tags"?: Array<unknown>;
+  "collapsed"?: boolean;
+  "subreddit_name_prefixed"?: string;
+  "controversiality"?: number;
+  "depth"?: number;
+  "author_flair_background_color"?: unknown;
+  "collapsed_because_crowd_control"?: unknown;
+  "mod_reports"?: Array<unknown>;
+  "num_reports"?: unknown;
+  "ups"?: number;
+  [key: string]: unknown;
+}) | ({
+  "url"?: string;
+  "created_utc"?: number;
+  "created_at_iso"?: string;
+  "subreddit_id"?: string;
+  "approved_at_utc"?: unknown;
+  "author_is_blocked"?: boolean;
+  "comment_type"?: unknown;
+  "awarders"?: Array<unknown>;
+  "mod_reason_by"?: unknown;
+  "banned_by"?: unknown;
+  "author_flair_type"?: string;
+  "total_awards_received"?: number;
+  "subreddit"?: string;
+  "author_flair_template_id"?: unknown;
+  "likes"?: unknown;
+  "replies"?: {
+  "items"?: Array<{
+  "url"?: string;
+  "created_utc"?: number;
+  "created_at_iso"?: string;
+  "subreddit_id"?: string;
+  "approved_at_utc"?: unknown;
+  "author_is_blocked"?: boolean;
+  "comment_type"?: unknown;
+  "awarders"?: Array<unknown>;
+  "mod_reason_by"?: unknown;
+  "banned_by"?: unknown;
+  "author_flair_type"?: string;
+  "total_awards_received"?: number;
+  "subreddit"?: string;
+  "author_flair_template_id"?: unknown;
+  "likes"?: unknown;
+  "replies"?: {
+  "items"?: Array<unknown>;
+  "more"?: {
+  "has_more"?: boolean;
+  "next_cursor"?: unknown;
+  [key: string]: unknown;
+};
+  [key: string]: unknown;
+};
+  "user_reports"?: Array<unknown>;
+  "saved"?: boolean;
+  "id"?: string;
+  "banned_at_utc"?: unknown;
+  "mod_reason_title"?: unknown;
+  "gilded"?: number;
+  "archived"?: boolean;
+  "collapsed_reason_code"?: unknown;
+  "no_follow"?: boolean;
+  "author"?: string;
+  "can_mod_post"?: boolean;
+  "send_replies"?: boolean;
+  "parent_id"?: string;
+  "score"?: number;
+  "author_fullname"?: string;
+  "removal_reason"?: unknown;
+  "approved_by"?: unknown;
+  "mod_note"?: unknown;
+  "all_awardings"?: Array<unknown>;
+  "body"?: string;
+  "edited"?: boolean;
+  "top_awarded_type"?: unknown;
+  "downs"?: number;
+  "author_flair_css_class"?: unknown;
+  "name"?: string;
+  "is_submitter"?: boolean;
+  "collapsed"?: boolean;
+  "author_flair_richtext"?: Array<unknown>;
+  "author_patreon_flair"?: boolean;
+  "body_html"?: string;
+  "gildings"?: {
+  [key: string]: unknown;
+};
+  "collapsed_reason"?: unknown;
+  "distinguished"?: unknown;
+  "associated_award"?: unknown;
+  "stickied"?: boolean;
+  "author_premium"?: boolean;
+  "can_gild"?: boolean;
+  "link_id"?: string;
+  "unrepliable_reason"?: unknown;
+  "author_flair_text_color"?: unknown;
+  "score_hidden"?: boolean;
+  "permalink"?: string;
+  "subreddit_type"?: string;
+  "locked"?: boolean;
+  "report_reasons"?: unknown;
+  "created"?: number;
+  "author_flair_text"?: unknown;
+  "treatment_tags"?: Array<unknown>;
+  "subreddit_name_prefixed"?: string;
+  "controversiality"?: number;
+  "depth"?: number;
+  "author_flair_background_color"?: unknown;
+  "collapsed_because_crowd_control"?: unknown;
+  "mod_reports"?: Array<unknown>;
+  "num_reports"?: unknown;
+  "ups"?: number;
+  [key: string]: unknown;
+}>;
+  "more"?: {
+  "has_more"?: boolean;
+  "cursor"?: string;
+  [key: string]: unknown;
+};
+  [key: string]: unknown;
+};
+  "user_reports"?: Array<unknown>;
+  "saved"?: boolean;
+  "id"?: string;
+  "banned_at_utc"?: unknown;
+  "mod_reason_title"?: unknown;
+  "gilded"?: number;
+  "archived"?: boolean;
+  "collapsed_reason_code"?: unknown;
+  "no_follow"?: boolean;
+  "author"?: string;
+  "can_mod_post"?: boolean;
+  "send_replies"?: boolean;
+  "parent_id"?: string;
+  "score"?: number;
+  "author_fullname"?: string;
+  "removal_reason"?: unknown;
+  "approved_by"?: unknown;
+  "mod_note"?: unknown;
+  "all_awardings"?: Array<unknown>;
+  "body"?: string;
+  "edited"?: boolean;
+  "top_awarded_type"?: unknown;
+  "author_flair_css_class"?: unknown;
+  "name"?: string;
+  "is_submitter"?: boolean;
+  "downs"?: number;
+  "author_flair_richtext"?: Array<unknown>;
+  "author_patreon_flair"?: boolean;
+  "body_html"?: string;
+  "gildings"?: {
+  [key: string]: unknown;
+};
+  "collapsed_reason"?: unknown;
+  "distinguished"?: unknown;
+  "associated_award"?: unknown;
+  "stickied"?: boolean;
+  "author_premium"?: boolean;
+  "can_gild"?: boolean;
+  "link_id"?: string;
+  "unrepliable_reason"?: unknown;
+  "author_flair_text_color"?: unknown;
+  "score_hidden"?: boolean;
+  "permalink"?: string;
+  "subreddit_type"?: string;
+  "locked"?: boolean;
+  "report_reasons"?: unknown;
+  "created"?: number;
+  "author_flair_text"?: unknown;
+  "treatment_tags"?: Array<unknown>;
+  "collapsed"?: boolean;
+  "subreddit_name_prefixed"?: string;
+  "controversiality"?: number;
+  "depth"?: number;
+  "author_flair_background_color"?: unknown;
+  "collapsed_because_crowd_control"?: unknown;
+  "mod_reports"?: Array<unknown>;
+  "num_reports"?: unknown;
+  "ups"?: number;
+  [key: string]: unknown;
+}) | ({
+  "url"?: string;
+  "created_utc"?: number;
+  "created_at_iso"?: string;
+  "subreddit_id"?: string;
+  "approved_at_utc"?: unknown;
+  "author_is_blocked"?: boolean;
+  "comment_type"?: unknown;
+  "awarders"?: Array<unknown>;
+  "mod_reason_by"?: unknown;
+  "banned_by"?: unknown;
+  "author_flair_type"?: string;
+  "total_awards_received"?: number;
+  "subreddit"?: string;
+  "author_flair_template_id"?: unknown;
+  "likes"?: unknown;
+  "replies"?: {
+  "items"?: Array<unknown>;
+  "more"?: {
+  "has_more"?: boolean;
+  "cursor"?: string;
+  [key: string]: unknown;
+};
+  [key: string]: unknown;
+};
+  "user_reports"?: Array<unknown>;
+  "saved"?: boolean;
+  "id"?: string;
+  "banned_at_utc"?: unknown;
+  "mod_reason_title"?: unknown;
+  "gilded"?: number;
+  "archived"?: boolean;
+  "collapsed_reason_code"?: unknown;
+  "no_follow"?: boolean;
+  "author"?: string;
+  "can_mod_post"?: boolean;
+  "send_replies"?: boolean;
+  "parent_id"?: string;
+  "score"?: number;
+  "author_fullname"?: string;
+  "removal_reason"?: unknown;
+  "approved_by"?: unknown;
+  "mod_note"?: unknown;
+  "all_awardings"?: Array<unknown>;
+  "body"?: string;
+  "edited"?: boolean;
+  "top_awarded_type"?: unknown;
+  "author_flair_css_class"?: unknown;
+  "name"?: string;
+  "is_submitter"?: boolean;
+  "downs"?: number;
+  "author_flair_richtext"?: Array<unknown>;
+  "author_patreon_flair"?: boolean;
+  "body_html"?: string;
+  "gildings"?: {
+  [key: string]: unknown;
+};
+  "collapsed_reason"?: unknown;
+  "distinguished"?: unknown;
+  "associated_award"?: unknown;
+  "stickied"?: boolean;
+  "author_premium"?: boolean;
+  "can_gild"?: boolean;
+  "link_id"?: string;
+  "unrepliable_reason"?: unknown;
+  "author_flair_text_color"?: unknown;
+  "score_hidden"?: boolean;
+  "permalink"?: string;
+  "subreddit_type"?: string;
+  "locked"?: boolean;
+  "report_reasons"?: unknown;
+  "created"?: number;
+  "author_flair_text"?: unknown;
+  "treatment_tags"?: Array<unknown>;
+  "collapsed"?: boolean;
+  "subreddit_name_prefixed"?: string;
+  "controversiality"?: number;
+  "depth"?: number;
+  "author_flair_background_color"?: unknown;
+  "collapsed_because_crowd_control"?: unknown;
+  "mod_reports"?: Array<unknown>;
+  "num_reports"?: unknown;
+  "ups"?: number;
+  [key: string]: unknown;
+})>;
   "more"?: {
   "has_more"?: boolean;
   "cursor"?: string;
@@ -19523,7 +21875,7 @@ export type PostV1RedditPostCommentsResponse = ({
   "parent_id"?: string;
   "url"?: string;
   "replies"?: {
-  "items"?: Array<{
+  "items"?: Array<({
   "url"?: string;
   "created_utc"?: number;
   "created_at_iso"?: string;
@@ -19607,7 +21959,427 @@ export type PostV1RedditPostCommentsResponse = ({
   "num_reports"?: unknown;
   "ups"?: number;
   [key: string]: unknown;
+}) | ({
+  "url"?: string;
+  "created_utc"?: number;
+  "created_at_iso"?: string;
+  "subreddit_id"?: string;
+  "approved_at_utc"?: unknown;
+  "author_is_blocked"?: boolean;
+  "comment_type"?: unknown;
+  "awarders"?: Array<unknown>;
+  "mod_reason_by"?: unknown;
+  "banned_by"?: unknown;
+  "author_flair_type"?: string;
+  "total_awards_received"?: number;
+  "subreddit"?: string;
+  "author_flair_template_id"?: unknown;
+  "likes"?: unknown;
+  "replies"?: {
+  "items"?: Array<{
+  "url"?: string;
+  "created_utc"?: number;
+  "created_at_iso"?: string;
+  "subreddit_id"?: string;
+  "approved_at_utc"?: unknown;
+  "author_is_blocked"?: boolean;
+  "comment_type"?: unknown;
+  "awarders"?: Array<unknown>;
+  "mod_reason_by"?: unknown;
+  "banned_by"?: unknown;
+  "author_flair_type"?: string;
+  "total_awards_received"?: number;
+  "subreddit"?: string;
+  "author_flair_template_id"?: unknown;
+  "likes"?: unknown;
+  "replies"?: {
+  "items"?: Array<unknown>;
+  "more"?: {
+  "has_more"?: boolean;
+  "next_cursor"?: unknown;
+  [key: string]: unknown;
+};
+  [key: string]: unknown;
+};
+  "user_reports"?: Array<unknown>;
+  "saved"?: boolean;
+  "id"?: string;
+  "banned_at_utc"?: unknown;
+  "mod_reason_title"?: unknown;
+  "gilded"?: number;
+  "archived"?: boolean;
+  "collapsed_reason_code"?: unknown;
+  "no_follow"?: boolean;
+  "author"?: string;
+  "can_mod_post"?: boolean;
+  "send_replies"?: boolean;
+  "parent_id"?: string;
+  "score"?: number;
+  "author_fullname"?: string;
+  "removal_reason"?: unknown;
+  "approved_by"?: unknown;
+  "mod_note"?: unknown;
+  "all_awardings"?: Array<unknown>;
+  "body"?: string;
+  "edited"?: boolean;
+  "top_awarded_type"?: unknown;
+  "downs"?: number;
+  "author_flair_css_class"?: unknown;
+  "name"?: string;
+  "is_submitter"?: boolean;
+  "collapsed"?: boolean;
+  "author_flair_richtext"?: Array<unknown>;
+  "author_patreon_flair"?: boolean;
+  "body_html"?: string;
+  "gildings"?: {
+  [key: string]: unknown;
+};
+  "collapsed_reason"?: unknown;
+  "distinguished"?: unknown;
+  "associated_award"?: unknown;
+  "stickied"?: boolean;
+  "author_premium"?: boolean;
+  "can_gild"?: boolean;
+  "link_id"?: string;
+  "unrepliable_reason"?: unknown;
+  "author_flair_text_color"?: unknown;
+  "score_hidden"?: boolean;
+  "permalink"?: string;
+  "subreddit_type"?: string;
+  "locked"?: boolean;
+  "report_reasons"?: unknown;
+  "created"?: number;
+  "author_flair_text"?: unknown;
+  "treatment_tags"?: Array<unknown>;
+  "subreddit_name_prefixed"?: string;
+  "controversiality"?: number;
+  "depth"?: number;
+  "author_flair_background_color"?: unknown;
+  "collapsed_because_crowd_control"?: unknown;
+  "mod_reports"?: Array<unknown>;
+  "num_reports"?: unknown;
+  "ups"?: number;
+  [key: string]: unknown;
 }>;
+  "more"?: {
+  "has_more"?: boolean;
+  "next_cursor"?: unknown;
+  [key: string]: unknown;
+};
+  [key: string]: unknown;
+};
+  "user_reports"?: Array<unknown>;
+  "saved"?: boolean;
+  "id"?: string;
+  "banned_at_utc"?: unknown;
+  "mod_reason_title"?: unknown;
+  "gilded"?: number;
+  "archived"?: boolean;
+  "collapsed_reason_code"?: unknown;
+  "no_follow"?: boolean;
+  "author"?: string;
+  "can_mod_post"?: boolean;
+  "send_replies"?: boolean;
+  "parent_id"?: string;
+  "score"?: number;
+  "author_fullname"?: string;
+  "removal_reason"?: unknown;
+  "approved_by"?: unknown;
+  "mod_note"?: unknown;
+  "all_awardings"?: Array<unknown>;
+  "body"?: string;
+  "edited"?: boolean;
+  "top_awarded_type"?: unknown;
+  "author_flair_css_class"?: unknown;
+  "name"?: string;
+  "is_submitter"?: boolean;
+  "downs"?: number;
+  "author_flair_richtext"?: Array<unknown>;
+  "author_patreon_flair"?: boolean;
+  "body_html"?: string;
+  "gildings"?: {
+  [key: string]: unknown;
+};
+  "collapsed_reason"?: unknown;
+  "distinguished"?: unknown;
+  "associated_award"?: unknown;
+  "stickied"?: boolean;
+  "author_premium"?: boolean;
+  "can_gild"?: boolean;
+  "link_id"?: string;
+  "unrepliable_reason"?: unknown;
+  "author_flair_text_color"?: unknown;
+  "score_hidden"?: boolean;
+  "permalink"?: string;
+  "subreddit_type"?: string;
+  "locked"?: boolean;
+  "report_reasons"?: unknown;
+  "created"?: number;
+  "author_flair_text"?: unknown;
+  "treatment_tags"?: Array<unknown>;
+  "collapsed"?: boolean;
+  "subreddit_name_prefixed"?: string;
+  "controversiality"?: number;
+  "depth"?: number;
+  "author_flair_background_color"?: unknown;
+  "collapsed_because_crowd_control"?: unknown;
+  "mod_reports"?: Array<unknown>;
+  "num_reports"?: unknown;
+  "ups"?: number;
+  [key: string]: unknown;
+}) | ({
+  "url"?: string;
+  "created_utc"?: number;
+  "created_at_iso"?: string;
+  "subreddit_id"?: string;
+  "approved_at_utc"?: unknown;
+  "author_is_blocked"?: boolean;
+  "comment_type"?: unknown;
+  "awarders"?: Array<unknown>;
+  "mod_reason_by"?: unknown;
+  "banned_by"?: unknown;
+  "author_flair_type"?: string;
+  "total_awards_received"?: number;
+  "subreddit"?: string;
+  "author_flair_template_id"?: unknown;
+  "likes"?: unknown;
+  "replies"?: {
+  "items"?: Array<{
+  "url"?: string;
+  "created_utc"?: number;
+  "created_at_iso"?: string;
+  "subreddit_id"?: string;
+  "approved_at_utc"?: unknown;
+  "author_is_blocked"?: boolean;
+  "comment_type"?: unknown;
+  "awarders"?: Array<unknown>;
+  "mod_reason_by"?: unknown;
+  "banned_by"?: unknown;
+  "author_flair_type"?: string;
+  "total_awards_received"?: number;
+  "subreddit"?: string;
+  "author_flair_template_id"?: unknown;
+  "likes"?: unknown;
+  "replies"?: {
+  "items"?: Array<unknown>;
+  "more"?: {
+  "has_more"?: boolean;
+  "next_cursor"?: unknown;
+  [key: string]: unknown;
+};
+  [key: string]: unknown;
+};
+  "user_reports"?: Array<unknown>;
+  "saved"?: boolean;
+  "id"?: string;
+  "banned_at_utc"?: unknown;
+  "mod_reason_title"?: unknown;
+  "gilded"?: number;
+  "archived"?: boolean;
+  "collapsed_reason_code"?: unknown;
+  "no_follow"?: boolean;
+  "author"?: string;
+  "can_mod_post"?: boolean;
+  "send_replies"?: boolean;
+  "parent_id"?: string;
+  "score"?: number;
+  "author_fullname"?: string;
+  "removal_reason"?: unknown;
+  "approved_by"?: unknown;
+  "mod_note"?: unknown;
+  "all_awardings"?: Array<unknown>;
+  "body"?: string;
+  "edited"?: boolean;
+  "top_awarded_type"?: unknown;
+  "downs"?: number;
+  "author_flair_css_class"?: unknown;
+  "name"?: string;
+  "is_submitter"?: boolean;
+  "collapsed"?: boolean;
+  "author_flair_richtext"?: Array<unknown>;
+  "author_patreon_flair"?: boolean;
+  "body_html"?: string;
+  "gildings"?: {
+  [key: string]: unknown;
+};
+  "collapsed_reason"?: unknown;
+  "distinguished"?: unknown;
+  "associated_award"?: unknown;
+  "stickied"?: boolean;
+  "author_premium"?: boolean;
+  "can_gild"?: boolean;
+  "link_id"?: string;
+  "unrepliable_reason"?: unknown;
+  "author_flair_text_color"?: unknown;
+  "score_hidden"?: boolean;
+  "permalink"?: string;
+  "subreddit_type"?: string;
+  "locked"?: boolean;
+  "report_reasons"?: unknown;
+  "created"?: number;
+  "author_flair_text"?: unknown;
+  "treatment_tags"?: Array<unknown>;
+  "subreddit_name_prefixed"?: string;
+  "controversiality"?: number;
+  "depth"?: number;
+  "author_flair_background_color"?: unknown;
+  "collapsed_because_crowd_control"?: unknown;
+  "mod_reports"?: Array<unknown>;
+  "num_reports"?: unknown;
+  "ups"?: number;
+  [key: string]: unknown;
+}>;
+  "more"?: {
+  "has_more"?: boolean;
+  "cursor"?: string;
+  [key: string]: unknown;
+};
+  [key: string]: unknown;
+};
+  "user_reports"?: Array<unknown>;
+  "saved"?: boolean;
+  "id"?: string;
+  "banned_at_utc"?: unknown;
+  "mod_reason_title"?: unknown;
+  "gilded"?: number;
+  "archived"?: boolean;
+  "collapsed_reason_code"?: unknown;
+  "no_follow"?: boolean;
+  "author"?: string;
+  "can_mod_post"?: boolean;
+  "send_replies"?: boolean;
+  "parent_id"?: string;
+  "score"?: number;
+  "author_fullname"?: string;
+  "removal_reason"?: unknown;
+  "approved_by"?: unknown;
+  "mod_note"?: unknown;
+  "all_awardings"?: Array<unknown>;
+  "body"?: string;
+  "edited"?: boolean;
+  "top_awarded_type"?: unknown;
+  "author_flair_css_class"?: unknown;
+  "name"?: string;
+  "is_submitter"?: boolean;
+  "downs"?: number;
+  "author_flair_richtext"?: Array<unknown>;
+  "author_patreon_flair"?: boolean;
+  "body_html"?: string;
+  "gildings"?: {
+  [key: string]: unknown;
+};
+  "collapsed_reason"?: unknown;
+  "distinguished"?: unknown;
+  "associated_award"?: unknown;
+  "stickied"?: boolean;
+  "author_premium"?: boolean;
+  "can_gild"?: boolean;
+  "link_id"?: string;
+  "unrepliable_reason"?: unknown;
+  "author_flair_text_color"?: unknown;
+  "score_hidden"?: boolean;
+  "permalink"?: string;
+  "subreddit_type"?: string;
+  "locked"?: boolean;
+  "report_reasons"?: unknown;
+  "created"?: number;
+  "author_flair_text"?: unknown;
+  "treatment_tags"?: Array<unknown>;
+  "collapsed"?: boolean;
+  "subreddit_name_prefixed"?: string;
+  "controversiality"?: number;
+  "depth"?: number;
+  "author_flair_background_color"?: unknown;
+  "collapsed_because_crowd_control"?: unknown;
+  "mod_reports"?: Array<unknown>;
+  "num_reports"?: unknown;
+  "ups"?: number;
+  [key: string]: unknown;
+}) | ({
+  "url"?: string;
+  "created_utc"?: number;
+  "created_at_iso"?: string;
+  "subreddit_id"?: string;
+  "approved_at_utc"?: unknown;
+  "author_is_blocked"?: boolean;
+  "comment_type"?: unknown;
+  "awarders"?: Array<unknown>;
+  "mod_reason_by"?: unknown;
+  "banned_by"?: unknown;
+  "author_flair_type"?: string;
+  "total_awards_received"?: number;
+  "subreddit"?: string;
+  "author_flair_template_id"?: unknown;
+  "likes"?: unknown;
+  "replies"?: {
+  "items"?: Array<unknown>;
+  "more"?: {
+  "has_more"?: boolean;
+  "cursor"?: string;
+  [key: string]: unknown;
+};
+  [key: string]: unknown;
+};
+  "user_reports"?: Array<unknown>;
+  "saved"?: boolean;
+  "id"?: string;
+  "banned_at_utc"?: unknown;
+  "mod_reason_title"?: unknown;
+  "gilded"?: number;
+  "archived"?: boolean;
+  "collapsed_reason_code"?: unknown;
+  "no_follow"?: boolean;
+  "author"?: string;
+  "can_mod_post"?: boolean;
+  "send_replies"?: boolean;
+  "parent_id"?: string;
+  "score"?: number;
+  "author_fullname"?: string;
+  "removal_reason"?: unknown;
+  "approved_by"?: unknown;
+  "mod_note"?: unknown;
+  "all_awardings"?: Array<unknown>;
+  "body"?: string;
+  "edited"?: boolean;
+  "top_awarded_type"?: unknown;
+  "author_flair_css_class"?: unknown;
+  "name"?: string;
+  "is_submitter"?: boolean;
+  "downs"?: number;
+  "author_flair_richtext"?: Array<unknown>;
+  "author_patreon_flair"?: boolean;
+  "body_html"?: string;
+  "gildings"?: {
+  [key: string]: unknown;
+};
+  "collapsed_reason"?: unknown;
+  "distinguished"?: unknown;
+  "associated_award"?: unknown;
+  "stickied"?: boolean;
+  "author_premium"?: boolean;
+  "can_gild"?: boolean;
+  "link_id"?: string;
+  "unrepliable_reason"?: unknown;
+  "author_flair_text_color"?: unknown;
+  "score_hidden"?: boolean;
+  "permalink"?: string;
+  "subreddit_type"?: string;
+  "locked"?: boolean;
+  "report_reasons"?: unknown;
+  "created"?: number;
+  "author_flair_text"?: unknown;
+  "treatment_tags"?: Array<unknown>;
+  "collapsed"?: boolean;
+  "subreddit_name_prefixed"?: string;
+  "controversiality"?: number;
+  "depth"?: number;
+  "author_flair_background_color"?: unknown;
+  "collapsed_because_crowd_control"?: unknown;
+  "mod_reports"?: Array<unknown>;
+  "num_reports"?: unknown;
+  "ups"?: number;
+  [key: string]: unknown;
+})>;
   "more"?: {
   "has_more"?: boolean;
   "cursor"?: string;
@@ -19978,7 +22750,7 @@ export type GetV1TruthsocialUserPostsResponse = ({
   "success"?: boolean;
   "credits_remaining"?: number;
   "credits_charged"?: number;
-  "posts"?: Array<{
+  "posts"?: Array<({
   "id"?: string;
   "text"?: string;
   "created_at"?: string;
@@ -20028,7 +22800,169 @@ export type GetV1TruthsocialUserPostsResponse = ({
   [key: string]: unknown;
 }>;
   [key: string]: unknown;
+}) | ({
+  "id"?: string;
+  "text"?: string;
+  "created_at"?: string;
+  "language"?: string;
+  "url"?: string;
+  "replies_count"?: number;
+  "reblogs_count"?: number;
+  "favourites_count"?: number;
+  "upvotes_count"?: number;
+  "downvotes_count"?: number;
+  "media_attachments"?: Array<unknown>;
+  [key: string]: unknown;
+}) | ({
+  "id"?: string;
+  "text"?: string;
+  "created_at"?: string;
+  "language"?: unknown;
+  "url"?: string;
+  "replies_count"?: number;
+  "reblogs_count"?: number;
+  "favourites_count"?: number;
+  "upvotes_count"?: number;
+  "downvotes_count"?: number;
+  "media_attachments"?: Array<unknown>;
+  [key: string]: unknown;
+}) | ({
+  "id"?: string;
+  "text"?: string;
+  "created_at"?: string;
+  "language"?: string;
+  "url"?: string;
+  "replies_count"?: number;
+  "reblogs_count"?: number;
+  "favourites_count"?: number;
+  "upvotes_count"?: number;
+  "downvotes_count"?: number;
+  "media_attachments"?: Array<{
+  "id"?: string;
+  "type"?: string;
+  "url"?: string;
+  "preview_url"?: string;
+  "external_video_id"?: unknown;
+  "remote_url"?: unknown;
+  "preview_remote_url"?: unknown;
+  "text_url"?: unknown;
+  "meta"?: {
+  "original"?: {
+  "aspect"?: number;
+  "height"?: number;
+  "size"?: string;
+  "width"?: number;
+  [key: string]: unknown;
+};
+  "small"?: {
+  "aspect"?: number;
+  "height"?: number;
+  "size"?: string;
+  "width"?: number;
+  [key: string]: unknown;
+};
+  [key: string]: unknown;
+};
+  "description"?: unknown;
+  "blurhash"?: string;
+  "processing"?: string;
+  [key: string]: unknown;
 }>;
+  [key: string]: unknown;
+}) | ({
+  "id"?: string;
+  "text"?: string;
+  "created_at"?: string;
+  "language"?: string;
+  "url"?: string;
+  "replies_count"?: number;
+  "reblogs_count"?: number;
+  "favourites_count"?: number;
+  "upvotes_count"?: number;
+  "downvotes_count"?: number;
+  "media_attachments"?: Array<{
+  "id"?: string;
+  "type"?: string;
+  "url"?: string;
+  "preview_url"?: string;
+  "external_video_id"?: string;
+  "remote_url"?: unknown;
+  "preview_remote_url"?: unknown;
+  "text_url"?: unknown;
+  "meta"?: {
+  "colors"?: {
+  "accent"?: string;
+  "background"?: string;
+  "foreground"?: string;
+  [key: string]: unknown;
+};
+  "original"?: {
+  "bitrate"?: number;
+  "duration"?: number;
+  "frame_rate"?: string;
+  "height"?: number;
+  "width"?: number;
+  [key: string]: unknown;
+};
+  "small"?: {
+  "aspect"?: number;
+  "height"?: number;
+  "size"?: string;
+  "width"?: number;
+  [key: string]: unknown;
+};
+  [key: string]: unknown;
+};
+  "description"?: unknown;
+  "blurhash"?: string;
+  "processing"?: string;
+  [key: string]: unknown;
+}>;
+  [key: string]: unknown;
+}) | ({
+  "id"?: string;
+  "text"?: string;
+  "created_at"?: string;
+  "language"?: unknown;
+  "url"?: string;
+  "replies_count"?: number;
+  "reblogs_count"?: number;
+  "favourites_count"?: number;
+  "upvotes_count"?: number;
+  "downvotes_count"?: number;
+  "media_attachments"?: Array<{
+  "id"?: string;
+  "type"?: string;
+  "url"?: string;
+  "preview_url"?: string;
+  "external_video_id"?: unknown;
+  "remote_url"?: unknown;
+  "preview_remote_url"?: unknown;
+  "text_url"?: unknown;
+  "meta"?: {
+  "original"?: {
+  "aspect"?: number;
+  "height"?: number;
+  "size"?: string;
+  "width"?: number;
+  [key: string]: unknown;
+};
+  "small"?: {
+  "aspect"?: number;
+  "height"?: number;
+  "size"?: string;
+  "width"?: number;
+  [key: string]: unknown;
+};
+  [key: string]: unknown;
+};
+  "description"?: unknown;
+  "blurhash"?: string;
+  "processing"?: string;
+  [key: string]: unknown;
+}>;
+  [key: string]: unknown;
+})>;
   "next_max_id"?: string;
   [key: string]: unknown;
 });
@@ -22093,11 +25027,15 @@ export type GetV1PinterestBoardResponse = ({
   "type"?: string;
   "videos_count"?: number;
   "user_count"?: number;
-  "recommend_scores"?: Array<{
+  "recommend_scores"?: Array<({
   "score"?: number;
   "count"?: number;
   [key: string]: unknown;
-}>;
+}) | ({
+  "score"?: number;
+  "count"?: number;
+  [key: string]: unknown;
+})>;
   "tags"?: Array<unknown>;
   "images_count"?: number;
   "responses_count"?: number;
@@ -22462,7 +25400,7 @@ export type GetV1TwitchUserVideosResponse = {
   "__typename"?: string;
   [key: string]: unknown;
 }>;
-  "featuredClips"?: Array<{
+  "featuredClips"?: Array<({
   "id"?: string;
   "slug"?: string;
   "clipTitle"?: string;
@@ -22519,7 +25457,49 @@ export type GetV1TwitchUserVideosResponse = {
 };
   "__typename"?: string;
   [key: string]: unknown;
-}>;
+}) | ({
+  "id"?: string;
+  "slug"?: string;
+  "clipTitle"?: string;
+  "clipViewCount"?: number;
+  "curator"?: {
+  "id"?: string;
+  "login"?: string;
+  "displayName"?: string;
+  "__typename"?: string;
+  [key: string]: unknown;
+};
+  "clipGame"?: {
+  "id"?: string;
+  "slug"?: string;
+  "name"?: string;
+  "displayName"?: string;
+  "boxArtURL"?: string;
+  "__typename"?: string;
+  [key: string]: unknown;
+};
+  "broadcaster"?: {
+  "id"?: string;
+  "login"?: string;
+  "displayName"?: string;
+  "profileImageURL"?: string;
+  "primaryColorHex"?: unknown;
+  "roles"?: {
+  "isPartner"?: boolean;
+  "__typename"?: string;
+  [key: string]: unknown;
+};
+  "__typename"?: string;
+  [key: string]: unknown;
+};
+  "thumbnailURL"?: string;
+  "createdAt"?: string;
+  "durationSeconds"?: number;
+  "isFeatured"?: boolean;
+  "guestStarParticipants"?: unknown;
+  "__typename"?: string;
+  [key: string]: unknown;
+})>;
   "similarStreamers"?: Array<{
   "id"?: string;
   "displayName"?: string;
@@ -22639,7 +25619,7 @@ export type GetV1TwitchClipParams = {
   "cache_max_age"?: "1d" | "3d" | "7d" | "14d" | "30d";
 };
 
-export type GetV1TwitchClipResponse = Array<{
+export type GetV1TwitchClipResponse = Array<({
   "data"?: {
   "clip"?: {
   "id"?: string;
@@ -22755,7 +25735,244 @@ export type GetV1TwitchClipResponse = Array<{
   [key: string]: unknown;
 };
   [key: string]: unknown;
-}>;
+}) | ({
+  "data"?: {
+  "user"?: {
+  "id"?: string;
+  "clips"?: {
+  "pageInfo"?: {
+  "hasNextPage"?: boolean;
+  "__typename"?: string;
+  [key: string]: unknown;
+};
+  "edges"?: Array<({
+  "cursor"?: unknown;
+  "node"?: {
+  "id"?: string;
+  "slug"?: string;
+  "url"?: string;
+  "embedURL"?: string;
+  "title"?: string;
+  "viewCount"?: number;
+  "language"?: string;
+  "curator"?: {
+  "id"?: string;
+  "login"?: string;
+  "displayName"?: string;
+  "__typename"?: string;
+  [key: string]: unknown;
+};
+  "game"?: {
+  "id"?: string;
+  "slug"?: string;
+  "name"?: string;
+  "boxArtURL"?: string;
+  "__typename"?: string;
+  [key: string]: unknown;
+};
+  "broadcaster"?: {
+  "id"?: string;
+  "login"?: string;
+  "displayName"?: string;
+  "profileImageURL"?: string;
+  "primaryColorHex"?: string;
+  "roles"?: {
+  "isPartner"?: boolean;
+  "__typename"?: string;
+  [key: string]: unknown;
+};
+  "__typename"?: string;
+  [key: string]: unknown;
+};
+  "thumbnailURL"?: string;
+  "createdAt"?: string;
+  "durationSeconds"?: number;
+  "champBadge"?: unknown;
+  "isFeatured"?: boolean;
+  "guestStarParticipants"?: unknown;
+  "__typename"?: string;
+  [key: string]: unknown;
+};
+  "__typename"?: string;
+  [key: string]: unknown;
+}) | ({
+  "cursor"?: unknown;
+  "node"?: {
+  "id"?: string;
+  "slug"?: string;
+  "url"?: string;
+  "embedURL"?: string;
+  "title"?: string;
+  "viewCount"?: number;
+  "language"?: string;
+  "curator"?: {
+  "id"?: string;
+  "login"?: string;
+  "displayName"?: string;
+  "__typename"?: string;
+  [key: string]: unknown;
+};
+  "game"?: {
+  "id"?: string;
+  "slug"?: string;
+  "name"?: string;
+  "boxArtURL"?: string;
+  "__typename"?: string;
+  [key: string]: unknown;
+};
+  "broadcaster"?: {
+  "id"?: string;
+  "login"?: string;
+  "displayName"?: string;
+  "profileImageURL"?: string;
+  "primaryColorHex"?: string;
+  "roles"?: {
+  "isPartner"?: boolean;
+  "__typename"?: string;
+  [key: string]: unknown;
+};
+  "__typename"?: string;
+  [key: string]: unknown;
+};
+  "thumbnailURL"?: string;
+  "createdAt"?: string;
+  "durationSeconds"?: number;
+  "champBadge"?: unknown;
+  "isFeatured"?: boolean;
+  "guestStarParticipants"?: {
+  "guests"?: Array<unknown>;
+  "sessionIdentifier"?: string;
+  "__typename"?: string;
+  [key: string]: unknown;
+};
+  "__typename"?: string;
+  [key: string]: unknown;
+};
+  "__typename"?: string;
+  [key: string]: unknown;
+}) | ({
+  "cursor"?: unknown;
+  "node"?: {
+  "id"?: string;
+  "slug"?: string;
+  "url"?: string;
+  "embedURL"?: string;
+  "title"?: string;
+  "viewCount"?: number;
+  "language"?: string;
+  "curator"?: unknown;
+  "game"?: {
+  "id"?: string;
+  "slug"?: string;
+  "name"?: string;
+  "boxArtURL"?: string;
+  "__typename"?: string;
+  [key: string]: unknown;
+};
+  "broadcaster"?: {
+  "id"?: string;
+  "login"?: string;
+  "displayName"?: string;
+  "profileImageURL"?: string;
+  "primaryColorHex"?: string;
+  "roles"?: {
+  "isPartner"?: boolean;
+  "__typename"?: string;
+  [key: string]: unknown;
+};
+  "__typename"?: string;
+  [key: string]: unknown;
+};
+  "thumbnailURL"?: string;
+  "createdAt"?: string;
+  "durationSeconds"?: number;
+  "champBadge"?: unknown;
+  "isFeatured"?: boolean;
+  "guestStarParticipants"?: unknown;
+  "__typename"?: string;
+  [key: string]: unknown;
+};
+  "__typename"?: string;
+  [key: string]: unknown;
+}) | ({
+  "cursor"?: string;
+  "node"?: {
+  "id"?: string;
+  "slug"?: string;
+  "url"?: string;
+  "embedURL"?: string;
+  "title"?: string;
+  "viewCount"?: number;
+  "language"?: string;
+  "curator"?: {
+  "id"?: string;
+  "login"?: string;
+  "displayName"?: string;
+  "__typename"?: string;
+  [key: string]: unknown;
+};
+  "game"?: {
+  "id"?: string;
+  "slug"?: string;
+  "name"?: string;
+  "boxArtURL"?: string;
+  "__typename"?: string;
+  [key: string]: unknown;
+};
+  "broadcaster"?: {
+  "id"?: string;
+  "login"?: string;
+  "displayName"?: string;
+  "profileImageURL"?: string;
+  "primaryColorHex"?: string;
+  "roles"?: {
+  "isPartner"?: boolean;
+  "__typename"?: string;
+  [key: string]: unknown;
+};
+  "__typename"?: string;
+  [key: string]: unknown;
+};
+  "thumbnailURL"?: string;
+  "createdAt"?: string;
+  "durationSeconds"?: number;
+  "champBadge"?: unknown;
+  "isFeatured"?: boolean;
+  "guestStarParticipants"?: unknown;
+  "__typename"?: string;
+  [key: string]: unknown;
+};
+  "__typename"?: string;
+  [key: string]: unknown;
+})>;
+  "__typename"?: string;
+  [key: string]: unknown;
+};
+  "__typename"?: string;
+  [key: string]: unknown;
+};
+  [key: string]: unknown;
+};
+  "extensions"?: {
+  "durationMilliseconds"?: number;
+  "operationName"?: string;
+  "requestID"?: string;
+  [key: string]: unknown;
+};
+  [key: string]: unknown;
+}) | ({
+  "data"?: {
+  "user"?: unknown;
+  [key: string]: unknown;
+};
+  "extensions"?: {
+  "durationMilliseconds"?: number;
+  "operationName"?: string;
+  "requestID"?: string;
+  [key: string]: unknown;
+};
+  [key: string]: unknown;
+})>;
 
 export type GetV1AppleMusicArtistParams = {
   "id"?: string;
@@ -23274,10 +26491,52 @@ export type GetV1SpotifyArtistResponse = {
   "uri"?: string;
   [key: string]: unknown;
 }>;
-  "discoveredOnV2"?: Array<{
+  "discoveredOnV2"?: Array<({
   "__typename"?: string;
   [key: string]: unknown;
+}) | ({
+  "__typename"?: string;
+  "description"?: string;
+  "id"?: string;
+  "images"?: Array<{
+  "sources"?: Array<{
+  "height"?: unknown;
+  "url"?: string;
+  "width"?: unknown;
+  [key: string]: unknown;
 }>;
+  [key: string]: unknown;
+}>;
+  "name"?: string;
+  "ownerV2"?: {
+  "__typename"?: string;
+  "name"?: string;
+  [key: string]: unknown;
+};
+  "uri"?: string;
+  [key: string]: unknown;
+}) | ({
+  "__typename"?: string;
+  "description"?: string;
+  "id"?: string;
+  "images"?: Array<{
+  "sources"?: Array<{
+  "height"?: number;
+  "url"?: string;
+  "width"?: number;
+  [key: string]: unknown;
+}>;
+  [key: string]: unknown;
+}>;
+  "name"?: string;
+  "ownerV2"?: {
+  "__typename"?: string;
+  "name"?: string;
+  [key: string]: unknown;
+};
+  "uri"?: string;
+  [key: string]: unknown;
+})>;
   "featuringV2"?: Array<{
   "__typename"?: string;
   "description"?: string;
@@ -26980,14 +30239,21 @@ export type GetV1FindSocialProfilesResponse = {
   "url"?: string;
   [key: string]: unknown;
 };
-  "profiles"?: Array<{
+  "profiles"?: Array<({
   "platform"?: string;
   "handle"?: string;
   "url"?: string;
   "confidence"?: number;
   "evidence"?: Array<string>;
   [key: string]: unknown;
-}>;
+}) | ({
+  "platform"?: string;
+  "handle"?: string;
+  "url"?: string;
+  "confidence"?: number;
+  "evidence"?: Array<string>;
+  [key: string]: unknown;
+})>;
   "link_in_bio_urls"?: Array<string>;
   "expanded_website_urls"?: Array<string>;
   "source_linked_profile_urls"?: Array<string>;
@@ -27086,7 +30352,7 @@ export type GetV1KomiResponse = {
   "facebook"?: string;
   "snapchat"?: string;
   "website"?: unknown;
-  "links"?: Array<{
+  "links"?: Array<({
   "id"?: string;
   "url"?: string;
   "order"?: number;
@@ -27097,7 +30363,20 @@ export type GetV1KomiResponse = {
   "versionId"?: string;
   "type"?: string;
   [key: string]: unknown;
-}>;
+}) | ({
+  "id"?: string;
+  "url"?: string;
+  "order"?: number;
+  "price"?: number;
+  "title"?: string;
+  "visible"?: boolean;
+  "currency"?: string;
+  "moduleId"?: string;
+  "thumbnail"?: string;
+  "versionId"?: string;
+  "type"?: string;
+  [key: string]: unknown;
+})>;
   [key: string]: unknown;
 };
 
@@ -27132,7 +30411,7 @@ export type GetV1PillarResponse = {
   "soundcloud"?: string;
   "apple_app_store"?: string;
   "google_app_store"?: string;
-  "links"?: Array<{
+  "links"?: Array<({
   "id"?: string;
   "type"?: string;
   "title"?: string;
@@ -27140,7 +30419,15 @@ export type GetV1PillarResponse = {
   "clicks"?: number;
   "order"?: unknown;
   [key: string]: unknown;
-}>;
+}) | ({
+  "id"?: string;
+  "type"?: string;
+  "title"?: string;
+  "url"?: string;
+  "clicks"?: number;
+  "order"?: number;
+  [key: string]: unknown;
+})>;
   "products"?: Array<{
   "id"?: string;
   "title"?: string;

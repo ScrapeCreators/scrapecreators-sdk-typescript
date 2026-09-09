@@ -20,13 +20,33 @@ function operationName(method, apiPath) {
     .join("")}`;
 }
 
+function componentTypeName(name) {
+  return `Schema${String(name)
+    .split(/[^A-Za-z0-9]+/)
+    .filter(Boolean)
+    .map(upperFirst)
+    .join("")}`;
+}
+
+const componentSchemas = Object.entries(spec.components?.schemas || {});
+const componentTypeNames = new Map(
+  componentSchemas.map(([name]) => [name, componentTypeName(name)]),
+);
+
 function schemaType(schema, depth = 0) {
   if (!schema || typeof schema !== "object" || depth > 30) return "unknown";
   if (Object.hasOwn(schema, "const")) return JSON.stringify(schema.const);
   if (Array.isArray(schema.enum) && schema.enum.length) {
     return schema.enum.map((value) => JSON.stringify(value)).join(" | ");
   }
-  if (schema.$ref) return "unknown";
+  if (schema.$ref) {
+    const prefix = "#/components/schemas/";
+    if (!schema.$ref.startsWith(prefix)) return "unknown";
+    const name = decodeURIComponent(
+      schema.$ref.slice(prefix.length).replace(/~1/g, "/").replace(/~0/g, "~"),
+    );
+    return componentTypeNames.get(name) || "unknown";
+  }
   if (schema.oneOf) return schema.oneOf.map((part) => `(${schemaType(part, depth + 1)})`).join(" | ");
   if (schema.anyOf) return schema.anyOf.map((part) => `(${schemaType(part, depth + 1)})`).join(" | ");
   if (schema.allOf) return schema.allOf.map((part) => `(${schemaType(part, depth + 1)})`).join(" & ");
@@ -90,6 +110,10 @@ const blocks = [
   "// This file is generated from openapi/openapi.json. Do not edit it directly.",
   'import { BaseClient, type RequestOptions } from "./client.js";',
 ];
+
+for (const [name, schema] of componentSchemas) {
+  blocks.push(`export type ${componentTypeNames.get(name)} = ${schemaType(schema)};`);
+}
 
 for (const { name, operation, parameters } of operations) {
   const typeName = upperFirst(name);
