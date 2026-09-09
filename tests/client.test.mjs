@@ -99,3 +99,28 @@ test("timeout aborts a pending fetch with TimeoutError", async () => {
     (error) => error instanceof DOMException && error.name === "TimeoutError",
   );
 });
+
+test("timeout remains active while the response body is streaming", { timeout: 500 }, async () => {
+  const client = new ScrapeCreators({
+    apiKey: "key",
+    timeoutMs: 5,
+    fetch: async (_input, init) =>
+      new Response(
+        new ReadableStream({
+          start(controller) {
+            init.signal.addEventListener(
+              "abort",
+              () => controller.error(init.signal.reason),
+              { once: true },
+            );
+          },
+        }),
+        { status: 200, headers: { "content-type": "application/json" } },
+      ),
+  });
+
+  await assert.rejects(
+    client.getV1AccountCreditBalance(),
+    (error) => error instanceof DOMException && error.name === "TimeoutError",
+  );
+});

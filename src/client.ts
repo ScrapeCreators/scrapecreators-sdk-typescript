@@ -104,30 +104,31 @@ export abstract class BaseClient {
         )
       : undefined;
 
-    let response: Response;
     try {
-      response = await this.fetchFn(url, {
+      const response = await this.fetchFn(url, {
         method,
         headers,
         ...(body === undefined ? {} : { body }),
         signal: controller.signal,
       });
+
+      const text = await response.text();
+      let responseBody: unknown;
+      if (text) {
+        try {
+          responseBody = JSON.parse(text);
+        } catch {
+          responseBody = text;
+        }
+      }
+
+      if (!response.ok) {
+        throw new ScrapeCreatorsError(response.status, responseBody, response.headers);
+      }
+      return responseBody as T;
     } finally {
       if (timer !== undefined) clearTimeout(timer);
       externalSignal?.removeEventListener("abort", forwardAbort);
     }
-
-    const text = await response.text();
-    let responseBody: unknown;
-    if (text) {
-      try {
-        responseBody = JSON.parse(text);
-      } catch {
-        responseBody = text;
-      }
-    }
-
-    if (!response.ok) throw new ScrapeCreatorsError(response.status, responseBody, response.headers);
-    return responseBody as T;
   }
 }
