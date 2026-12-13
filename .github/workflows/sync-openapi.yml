@@ -1,0 +1,44 @@
+name: Sync OpenAPI contract
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 4 * * *"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: node scripts/sync-openapi.mjs
+      - run: pnpm check
+
+      - name: Open update PR
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- openapi/openapi.json src/generated.ts; then
+            exit 0
+          fi
+          if [ "$(gh pr list --state open --search 'in:title Sync OpenAPI contract' --json number --jq length)" != "0" ]; then
+            echo "An OpenAPI sync PR is already open."
+            exit 0
+          fi
+          branch="automation/openapi-sync-${GITHUB_RUN_ID}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git add openapi/openapi.json src/generated.ts
+          git commit -m "sync OpenAPI contract"
+          git push -u origin "$branch"
+          gh pr create --title "Sync OpenAPI contract" --body "Automated SDK regeneration from the published ScrapeCreators OpenAPI contract." --base master --head "$branch"
