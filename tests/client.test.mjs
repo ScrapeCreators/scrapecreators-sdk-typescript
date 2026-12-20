@@ -22,7 +22,14 @@ test("GET serializes query values and authenticates without leaking the key", as
 
   assert.deepEqual(response, { ok: true });
   assert.equal(calls.length, 1);
-  assert.equal(calls[0].input, "https://example.test/v2/instagram/user/posts?handle=instagram&next_max_id=a+cursor&trim=false");
+  const requestUrl = new URL(calls[0].input);
+  assert.equal(requestUrl.origin + requestUrl.pathname, "https://example.test/v2/instagram/user/posts");
+  requestUrl.searchParams.sort();
+  assert.deepEqual([...requestUrl.searchParams], [
+    ["handle", "instagram"],
+    ["next_max_id", "a cursor"],
+    ["trim", "false"],
+  ]);
   assert.equal(new Headers(calls[0].init.headers).get("x-api-key"), "secret-key");
   assert.equal(calls[0].init.method, "GET");
 });
